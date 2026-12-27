@@ -15,8 +15,9 @@ header h1{font-size:42px}header p{font-size:18px;margin-top:8px}
 .nav a{color:white;text-decoration:none;margin:0 8px;font-weight:bold;font-size:14px}
 .section{max-width:900px;margin:20px auto;padding:0 15px}
 h2{text-align:center;color:#4A148C;font-size:28px;margin:25px 0 15px}
+h3{color:#E65100;margin:15px 0 5px}
 .card{background:white;border-radius:15px;padding:20px;margin-bottom:18px;box-shadow:0 4px 12px rgba(0,0,0,0.1);border-left:6px solid #FF6B00}
-.card h3{font-size:22px;color:#E65100}.card p{margin:8px 0;line-height:1.6}
+.card p{margin:8px 0;line-height:1.6}
 .tag{display:inline-block;padding:4px 12px;border-radius:15px;font-size:13px;font-weight:bold;color:white}
 .t1{background:#E91E63}.t2{background:#2196F3}.t3{background:#4CAF50}.t4{background:#9C27B0}.t5{background:#FF5722}
 .fee{color:#E65100;font-weight:bold}
@@ -63,8 +64,8 @@ footer{background:#212121;color:white;text-align:center;padding:20px;font-size:1
 <div class="fee-box"><b>🎟️ Registration Fee: ₹100 /-</b><br>Anyone can register! Pay fee on spot / to organizer.<br>Fill form below and send on WhatsApp to confirm your slot!</div>
 <label>👤 Your Name *</label>
 <input id="name" placeholder="Ex: Ramesh">
-<label>📱 Phone Number *</label>
-<input id="phone" placeholder="98765 43210" type="tel">
+<label>📱 Your Phone Number *</label>
+<input id="phone" placeholder="Enter Your Own Phone Number" type="tel">
 <label>🏆 Which Competition? *</label>
 <select id="game">
 <option>🌸 Rangoli Competition - ₹100</option>
@@ -84,19 +85,39 @@ footer{background:#212121;color:white;text-align:center;padding:20px;font-size:1
 <label>📝 Anything Else?</label>
 <textarea id="msg" rows="2" placeholder="Ex: Our team has 11 members"></textarea>
 <button onclick="sendWA()">💬 Register Now - Send on WhatsApp</button>
-<p style="font-size:13px;color:#888;text-align:center;margin-top:8px">WhatsApp will open, just press Send! Your slot will be confirmed.</p>
+<p style="font-size:13px;color:#888;text-align:center;margin-top:8px">After clicking, WhatsApp will open and message will go to Organizer - 94404 49802. Just press Send!</p>
 </div>
 </div>
+
 <div class="section" id="teams">
-<h2>🏏 Cricket Teams - Registered</h2>
-<p style="text-align:center">Add your team here too! Entry Fee ₹100 per player.</p>
+<h2>🏆 All Teams - Registered</h2>
+<p style="text-align:center">Add your team here! Entry Fee ₹100 per player.</p>
+
+<h3>🏏 Cricket Teams</h3>
 <label>🏏 Team Name</label>
-<input id="newTeam" placeholder="Ex: CPL Kings">
+<input id="newCricket" placeholder="Ex: CPL Kings">
 <label>👑 Captain Name</label>
-<input id="captain" placeholder="Captain Name">
-<button onclick="addTeam()" style="background:#4A148C">➕ Add My Team</button>
-<div id="teamList" style="margin-top:15px"></div>
+<input id="capCricket" placeholder="Captain Name">
+<button onclick="addTeam('cricket')" style="background:#4A148C">➕ Add My Cricket Team</button>
+<div id="listCricket" style="margin-top:10px"></div>
+
+<h3>🤼 Kabaddi Teams</h3>
+<label>🤼 Team Name</label>
+<input id="newKabaddi" placeholder="Ex: Thanda Tigers">
+<label>👑 Captain Name</label>
+<input id="capKabaddi" placeholder="Captain Name">
+<button onclick="addTeam('kabaddi')" style="background:#9C27B0">➕ Add My Kabaddi Team</button>
+<div id="listKabaddi" style="margin-top:10px"></div>
+
+<h3>🏐 Volleyball Teams</h3>
+<label>🏐 Team Name</label>
+<input id="newVolley" placeholder="Ex: Repalle Smashers">
+<label>👑 Captain Name</label>
+<input id="capVolley" placeholder="Captain Name">
+<button onclick="addTeam('volleyball')" style="background:#FF5722">➕ Add My Volleyball Team</button>
+<div id="listVolley" style="margin-top:10px"></div>
 </div>
+
 <div class="section" id="winners">
 <h2>🥇 Last Year Winners</h2>
 <table>
@@ -111,7 +132,7 @@ footer{background:#212121;color:white;text-align:center;padding:20px;font-size:1
 <div class="section">
 <a class="btn btn2" href="https://wa.me/919440449802?text=Hi! I want to join CPL THANDA competitions. Fee Rs.100">📞 Contact Organizer - 94404 49802</a>
 </div>
-<footer><p>CPL THANDA © 2026 | Our Village - Our Festival ❤️<br>Entry Fee ₹100 Only | Anyone Can Join!</p></footer>
+<footer><p>Organizer: 94404 49802<br>CPL THANDA © 2026 | Our Village - Our Festival ❤️<br>Entry Fee ₹100 Only | Anyone Can Join!</p></footer>
 <script>
 function sendWA(){
 let n=document.getElementById('name').value;
@@ -120,24 +141,32 @@ let g=document.getElementById('game').value;
 let t=document.getElementById('team').value;
 let pay=document.getElementById('pay').value;
 let m=document.getElementById('msg').value;
-if(!n||!p){alert('Bro! Name and Phone Number are required!');return;}
-let text="🏆 CPL THANDA REGISTRATION%0A%0A👤 Name: "+n+"%0A📱 Phone: "+p+"%0A🏆 Competition: "+g+"%0A👥 Team: "+t+"%0A💰 Fee: Rs.100 - "+pay+"%0A📝 Message: "+m;
+if(!n||!p){alert('Please enter Your Name and Your Phone Number!');return;}
+let text="🏆 CPL THANDA REGISTRATION%0A%0A👤 Participant Name: "+n+"%0A📱 Participant Phone: "+p+"%0A🏆 Competition: "+g+"%0A👥 Team: "+t+"%0A💰 Fee: Rs.100 - "+pay+"%0A📝 Message: "+m;
 window.open("https://wa.me/919440449802?text="+text,"_blank");
 }
-let teams=JSON.parse(localStorage.getItem('cplTeams')||'["Repalle Rock Stars - Captain: Ramesh","CPL Kings - Captain: Suresh"]');
-function showTeams(){
-document.getElementById('teamList').innerHTML=teams.map((t,i)=>'<div class="team"><span>🏏 '+t+'</span><b>#'+(i+1)+'</b></div>').join('');
+let data={
+cricket: JSON.parse(localStorage.getItem('cplCricket')||'["Repalle Rock Stars - Captain: Ramesh","CPL Kings - Captain: Suresh"]'),
+kabaddi: JSON.parse(localStorage.getItem('cplKabaddi')||'["Thanda Tigers - Captain: Ravi"]'),
+volleyball: JSON.parse(localStorage.getItem('cplVolley')||'["Repalle Smashers - Captain: Kiran"]')
+};
+function showAll(){
+document.getElementById('listCricket').innerHTML=data.cricket.map((t,i)=>'<div class="team"><span>🏏 '+t+'</span><b>#'+(i+1)+'</b></div>').join('');
+document.getElementById('listKabaddi').innerHTML=data.kabaddi.map((t,i)=>'<div class="team"><span>🤼 '+t+'</span><b>#'+(i+1)+'</b></div>').join('');
+document.getElementById('listVolley').innerHTML=data.volleyball.map((t,i)=>'<div class="team"><span>🏐 '+t+'</span><b>#'+(i+1)+'</b></div>').join('');
 }
-function addTeam(){
-let t=document.getElementById('newTeam').value;
-let c=document.getElementById('captain').value;
+function addTeam(type){
+let map={cricket:['newCricket','capCricket','cplCricket'],kabaddi:['newKabaddi','capKabaddi','cplKabaddi'],volleyball:['newVolley','capVolley','cplVolley']};
+let ids=map[type];
+let t=document.getElementById(ids[0]).value;
+let c=document.getElementById(ids[1]).value;
 if(!t||!c){alert('Team Name and Captain Name required bro!');return;}
-teams.push(t+" - Captain: "+c);
-localStorage.setItem('cplTeams',JSON.stringify(teams));
-document.getElementById('newTeam').value='';document.getElementById('captain').value='';
-showTeams();alert('Super! Your Team Added! 🎉 Fee Rs.100 per player');
+data[type].push(t+" - Captain: "+c);
+localStorage.setItem(ids[2],JSON.stringify(data[type]));
+document.getElementById(ids[0]).value='';document.getElementById(ids[1]).value='';
+showAll();alert('Super! Your Team Added! 🎉 Fee Rs.100 per player');
 }
-showTeams();
+showAll();
 </script>
 </body>
 </html>
