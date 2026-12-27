@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="te"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CPL Thanda 2026</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',sans-serif}
+body{background:#0a0f1e;color:#fff;padding-bottom:20px}
+header{background:linear-gradient(135deg,#ff9933,#ff5722);padding:25px;text-align:center}
+header h1{font-size:34px} header p{opacity:.9;margin-top:5px}
+.hero{text-align:center;padding:30px 15px}
+.hero h2{font-size:26px;color:#ffcc00}
+.hero p{color:#ccc;margin:12px}
+.btn{display:inline-block;background:#25D366;color:#fff;padding:14px 28px;border-radius:30px;text-decoration:none;font-weight:bold;font-size:18px;margin:6px}
+.btn2{background:#ff9933}
+.card{background:#141b33;margin:15px;padding:20px;border-radius:15px;max-width:600px;margin-left:auto;margin-right:auto}
+.card h3{color:#ffcc00;margin-bottom:12px}
+.score{font-size:32px;text-align:center;font-weight:bold;line-height:1.4}
+table{width:100%;border-collapse:collapse;margin-top:8px}
+th,td{padding:10px;text-align:left;border-bottom:1px solid #333}
+th{color:#ffcc00}
+.team{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid #222}
+.team b{color:#ffcc00}
+input{width:100%;padding:11px;margin:5px 0;border-radius:8px;border:none}
+button{width:100%;padding:12px;background:#ff9933;border:none;border-radius:8px;color:#fff;font-weight:bold;font-size:16px}
+footer{text-align:center;color:#888;font-size:13px;margin-top:10px}
+</style></head><body>
+
+<header><h1>🏏 CPL THANDA</h1><p>Chintapalli Premier League | Season 1 - 2026</p></header>
+
+<div class="hero">
+<h2>క్రికెట్ పండగ మొదలైంది! 🔥</h2>
+<p>4 టీమ్స్, ఒక కప్! నీ టీమ్ లో జాయిన్ అవ్వు!</p>
+<a class="btn" href="https://chat.whatsapp.com/LaTwknFVSb34UX2D9UMh08" target="_blank">💬 Join on WhatsApp</a><br>
+<a class="btn btn2" href="#score">📊 Live Score</a>
+</div>
+
+<div class="card" id="score">
+<h3>🔴 LIVE SCORE BOARD</h3>
+<div class="score" id="liveScore">TEAM BALU<br>0/0 (0.0)</div>
+<p style="text-align:center;color:#ccc;margin-top:8px" id="liveMsg">మ్యాచ్ ఇంకా స్టార్ట్ కాలేదు</p>
+<p style="text-align:center;color:#ffcc00;margin-top:8px">Last Update: <span id="lastUpdate">-</span></p>
+</div>
+
+<div class="card">
+<h3>👥 TEAMS</h3>
+<div class="team"><span>🔵 TEAM BALU</span><b>Captain: Balu</b></div>
+<div class="team"><span>🟢 TEAM NITHVIK</span><b>Captain: Nithvik</b></div>
+<div class="team"><span>🟡 TEAM RITHVIK</span><b>Captain: Rithvik</b></div>
+<div class="team"><span>🔴 TEAM LATHVIK</span><b>Captain: Lathvik</b></div>
+</div>
+
+<div class="card">
+<h3>🏆 POINTS TABLE</h3>
+<table><tr><th>Team</th><th>P</th><th>W</th><th>Pts</th></tr>
+<tr><td>TEAM BALU</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>TEAM NITHVIK</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>TEAM RITHVIK</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>TEAM LATHVIK</td><td>0</td><td>0</td><td>0</td></tr></table>
+</div>
+
+<div class="card">
+<h3>📅 MATCHES</h3>
+<p>🏏 TEAM BALU vs TEAM NITHVIK</p>
+<p style="margin-top:8px">🏏 TEAM RITHVIK vs TEAM LATHVIK</p>
+<p style="margin-top:8px">🏏 Final - Top 2 Teams</p>
+</div>
+
+<div class="card">
+<h3>⚙️ Admin - Score Update</h3>
+<input id="team" placeholder="Team పేరు">
+<input id="runs" placeholder="Score - Ex: 145/4 (12.3)">
+<input id="msg" placeholder="Message - Ex: Need 20 runs in 12 balls">
+<button onclick="updateScore()">Score Update చేయి</button>
+</div>
+
+<footer>CPL Thanda © 2026 | Made with ❤️ for Chintapalli</footer>
+<script>
+function updateScore(){
+var t=document.getElementById('team').value||'TEAM BALU';
+var r=document.getElementById('runs').value||'0/0 (0.0)';
+var m=document.getElementById('msg').value||'మ్యాచ్ జరుగుతోంది...';
+document.getElementById('liveScore').innerHTML=t+'<br>'+r;
+document.getElementById('liveMsg').innerText=m;
+document.getElementById('lastUpdate').innerText=new Date().toLocaleString('en-IN');
+}
+</script></body></html>
