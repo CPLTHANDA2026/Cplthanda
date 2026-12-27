@@ -1,86 +1,143 @@
 <!DOCTYPE html>
-<html lang="te"><head><meta charset="UTF-8">
+<html lang="en">
+<head>
+<meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>CPL Thanda 2026</title>
+<title>CPL THANDA - Village Festival 2026</title>
 <style>
-*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',sans-serif}
-body{background:#0a0f1e;color:#fff;padding-bottom:20px}
-header{background:linear-gradient(135deg,#ff9933,#ff5722);padding:25px;text-align:center}
-header h1{font-size:34px} header p{opacity:.9;margin-top:5px}
-.hero{text-align:center;padding:30px 15px}
-.hero h2{font-size:26px;color:#ffcc00}
-.hero p{color:#ccc;margin:12px}
-.btn{display:inline-block;background:#25D366;color:#fff;padding:14px 28px;border-radius:30px;text-decoration:none;font-weight:bold;font-size:18px;margin:6px}
-.btn2{background:#ff9933}
-.card{background:#141b33;margin:15px;padding:20px;border-radius:15px;max-width:600px;margin-left:auto;margin-right:auto}
-.card h3{color:#ffcc00;margin-bottom:12px}
-.score{font-size:32px;text-align:center;font-weight:bold;line-height:1.4}
-table{width:100%;border-collapse:collapse;margin-top:8px}
-th,td{padding:10px;text-align:left;border-bottom:1px solid #333}
-th{color:#ffcc00}
-.team{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid #222}
-.team b{color:#ffcc00}
-input{width:100%;padding:11px;margin:5px 0;border-radius:8px;border:none}
-button{width:100%;padding:12px;background:#ff9933;border:none;border-radius:8px;color:#fff;font-weight:bold;font-size:16px}
-footer{text-align:center;color:#888;font-size:13px;margin-top:10px}
-</style></head><body>
-
-<header><h1>🏏 CPL THANDA</h1><p>Chintapalli Premier League | Season 1 - 2026</p></header>
-
-<div class="hero">
-<h2>క్రికెట్ పండగ మొదలైంది! 🔥</h2>
-<p>4 టీమ్స్, ఒక కప్! నీ టీమ్ లో జాయిన్ అవ్వు!</p>
-<a class="btn" href="https://chat.whatsapp.com/LaTwknFVSb34UX2D9UMh08" target="_blank">💬 Join on WhatsApp</a><br>
-<a class="btn btn2" href="#score">📊 Live Score</a>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Arial,sans-serif}
+body{background:#FFF8E1;color:#333}
+header{background:linear-gradient(135deg,#FF6B00,#FF9800);color:white;text-align:center;padding:35px 15px}
+header h1{font-size:42px}header p{font-size:18px;margin-top:8px}
+.badge{display:inline-block;background:white;color:#FF6B00;padding:6px 18px;border-radius:20px;font-weight:bold;margin-top:12px}
+.fee-badge{display:inline-block;background:#FFD600;color:#000;padding:8px 22px;border-radius:25px;font-weight:bold;font-size:18px;margin-top:12px}
+.nav{background:#4A148C;color:white;text-align:center;padding:12px;position:sticky;top:0;z-index:10}
+.nav a{color:white;text-decoration:none;margin:0 8px;font-weight:bold;font-size:14px}
+.section{max-width:900px;margin:20px auto;padding:0 15px}
+h2{text-align:center;color:#4A148C;font-size:28px;margin:25px 0 15px}
+.card{background:white;border-radius:15px;padding:20px;margin-bottom:18px;box-shadow:0 4px 12px rgba(0,0,0,0.1);border-left:6px solid #FF6B00}
+.card h3{font-size:22px;color:#E65100}.card p{margin:8px 0;line-height:1.6}
+.tag{display:inline-block;padding:4px 12px;border-radius:15px;font-size:13px;font-weight:bold;color:white}
+.t1{background:#E91E63}.t2{background:#2196F3}.t3{background:#4CAF50}.t4{background:#9C27B0}.t5{background:#FF5722}
+.fee{color:#E65100;font-weight:bold}
+table{width:100%;border-collapse:collapse;background:white;border-radius:12px;overflow:hidden;box-shadow:0 4px 12px rgba(0,0,0,0.1)}
+th{background:#4A148C;color:white;padding:12px}td{padding:12px;text-align:center;border-bottom:1px solid #eee}
+.btn{display:block;text-align:center;background:#25D366;color:white;padding:15px;border-radius:12px;text-decoration:none;font-weight:bold;font-size:18px;margin:12px 0}
+.btn2{background:#4A148C}
+input,select,textarea{width:100%;padding:13px;margin:8px 0;border:2px solid #ddd;border-radius:10px;font-size:16px}
+button{width:100%;background:#FF6B00;color:white;border:none;padding:15px;border-radius:12px;font-size:18px;font-weight:bold;cursor:pointer}
+.team{background:#fff;border:2px solid #FF9800;border-radius:12px;padding:12px;margin:8px 0;display:flex;justify-content:space-between;align-items:center}
+.fee-box{background:#FFF3E0;border:2px dashed #FF6B00;border-radius:12px;padding:15px;text-align:center;margin:12px 0}
+footer{background:#212121;color:white;text-align:center;padding:20px;font-size:14px}
+</style>
+</head>
+<body>
+<header>
+<h1>🎉 CPL THANDA 🎉</h1>
+<p>Village Festival - Sankranti Celebrations 2026</p>
+<div class="badge">📍 Repalle • Andhra Pradesh</div><br>
+<div class="fee-badge">🎟️ Entry Fee: Only ₹100 /- • Anyone Can Register!</div>
+</header>
+<div class="nav">
+<a href="#games">🏆 Competitions</a>
+<a href="#register">📝 Registration</a>
+<a href="#teams">🏏 Teams</a>
+<a href="#winners">🥇 Winners</a>
 </div>
-
-<div class="card" id="score">
-<h3>🔴 LIVE SCORE BOARD</h3>
-<div class="score" id="liveScore">TEAM BALU<br>0/0 (0.0)</div>
-<p style="text-align:center;color:#ccc;margin-top:8px" id="liveMsg">మ్యాచ్ ఇంకా స్టార్ట్ కాలేదు</p>
-<p style="text-align:center;color:#ffcc00;margin-top:8px">Last Update: <span id="lastUpdate">-</span></p>
+<div class="section">
+<h2>💬 Join WhatsApp Group</h2>
+<p style="text-align:center">All updates, match timings and photos will be shared here!</p>
+<a class="btn" href="https://chat.whatsapp.com/LaTwknFVSb34UX2D9UMh08">💬 Join WhatsApp Group</a>
 </div>
-
-<div class="card">
-<h3>👥 TEAMS</h3>
-<div class="team"><span>🔵 TEAM BALU</span><b>Captain: Balu</b></div>
-<div class="team"><span>🟢 TEAM NITHVIK</span><b>Captain: Nithvik</b></div>
-<div class="team"><span>🟡 TEAM RITHVIK</span><b>Captain: Rithvik</b></div>
-<div class="team"><span>🔴 TEAM LATHVIK</span><b>Captain: Lathvik</b></div>
+<div class="section" id="games">
+<h2>🏆 Village Competitions</h2>
+<div class="card"><h3>🌸 Rangoli Competition</h3><p><b>Time:</b> Sankranti Day, 7 AM Morning. Most beautiful Rangoli wins the prize!</p><p class="fee">Entry Fee: ₹100 /-</p><span class="tag t1">Open for All Women</span></div>
+<div class="card"><h3>🏃 Running Race</h3><p><b>Categories:</b> Kids (5-10), Teens (10-15), Open. 100m & 200m Race. Winners get Medal + Prize!</p><p class="fee">Entry Fee: ₹100 /-</p><span class="tag t2">Open for All</span></div>
+<div class="card"><h3>🏏 Cricket Tournament</h3><p><b>Format:</b> 8 Overs - 11 Players per Team. One team from each street. Final winners get Trophy + Cash Prize!</p><p class="fee">Entry Fee: ₹100 /- Per Person</p><span class="tag t3">Team Game</span></div>
+<div class="card"><h3>🤼 Kabaddi</h3><p><b>Format:</b> 7 vs 7 - Village Style Kabaddi. Old vs New - Who will win?</p><p class="fee">Entry Fee: ₹100 /- Per Person</p><span class="tag t4">Our Village Game</span></div>
+<div class="card"><h3>🏐 Volleyball</h3><p><b>Format:</b> 6 vs 6 - League + Final. Final match under lights in the evening!</p><p class="fee">Entry Fee: ₹100 /- Per Person</p><span class="tag t5">Evening Final</span></div>
 </div>
-
-<div class="card">
-<h3>🏆 POINTS TABLE</h3>
-<table><tr><th>Team</th><th>P</th><th>W</th><th>Pts</th></tr>
-<tr><td>TEAM BALU</td><td>0</td><td>0</td><td>0</td></tr>
-<tr><td>TEAM NITHVIK</td><td>0</td><td>0</td><td>0</td></tr>
-<tr><td>TEAM RITHVIK</td><td>0</td><td>0</td><td>0</td></tr>
-<tr><td>TEAM LATHVIK</td><td>0</td><td>0</td><td>0</td></tr></table>
+<div class="section" id="register">
+<h2>📝 Registration Form - ₹100 Only</h2>
+<div class="card" style="border-left-color:#25D366">
+<div class="fee-box"><b>🎟️ Registration Fee: ₹100 /-</b><br>Anyone can register! Pay fee on spot / to organizer.<br>Fill form below and send on WhatsApp to confirm your slot!</div>
+<label>👤 Your Name *</label>
+<input id="name" placeholder="Ex: Ramesh">
+<label>📱 Phone Number *</label>
+<input id="phone" placeholder="98765 43210" type="tel">
+<label>🏆 Which Competition? *</label>
+<select id="game">
+<option>🌸 Rangoli Competition - ₹100</option>
+<option>🏃 Running Race - ₹100</option>
+<option>🏏 Cricket - ₹100</option>
+<option>🤼 Kabaddi - ₹100</option>
+<option>🏐 Volleyball - ₹100</option>
+</select>
+<label>👥 Team Name (For Cricket / Kabaddi / Volleyball)</label>
+<input id="team" placeholder="Ex: Repalle Rock Stars">
+<label>💰 Payment Status</label>
+<select id="pay">
+<option>Will Pay on Spot - Cash</option>
+<option>Already Paid</option>
+<option>Will Pay on PhonePe / Google Pay</option>
+</select>
+<label>📝 Anything Else?</label>
+<textarea id="msg" rows="2" placeholder="Ex: Our team has 11 members"></textarea>
+<button onclick="sendWA()">💬 Register Now - Send on WhatsApp</button>
+<p style="font-size:13px;color:#888;text-align:center;margin-top:8px">WhatsApp will open, just press Send! Your slot will be confirmed.</p>
 </div>
-
-<div class="card">
-<h3>📅 MATCHES</h3>
-<p>🏏 TEAM BALU vs TEAM NITHVIK</p>
-<p style="margin-top:8px">🏏 TEAM RITHVIK vs TEAM LATHVIK</p>
-<p style="margin-top:8px">🏏 Final - Top 2 Teams</p>
 </div>
-
-<div class="card">
-<h3>⚙️ Admin - Score Update</h3>
-<input id="team" placeholder="Team పేరు">
-<input id="runs" placeholder="Score - Ex: 145/4 (12.3)">
-<input id="msg" placeholder="Message - Ex: Need 20 runs in 12 balls">
-<button onclick="updateScore()">Score Update చేయి</button>
+<div class="section" id="teams">
+<h2>🏏 Cricket Teams - Registered</h2>
+<p style="text-align:center">Add your team here too! Entry Fee ₹100 per player.</p>
+<label>🏏 Team Name</label>
+<input id="newTeam" placeholder="Ex: CPL Kings">
+<label>👑 Captain Name</label>
+<input id="captain" placeholder="Captain Name">
+<button onclick="addTeam()" style="background:#4A148C">➕ Add My Team</button>
+<div id="teamList" style="margin-top:15px"></div>
 </div>
-
-<footer>CPL Thanda © 2026 | Made with ❤️ for Chintapalli</footer>
+<div class="section" id="winners">
+<h2>🥇 Last Year Winners</h2>
+<table>
+<tr><th>Competition</th><th>Winner</th><th>Prize</th></tr>
+<tr><td>🌸 Rangoli</td><td>Write Name</td><td>🥇 1st Prize</td></tr>
+<tr><td>🏃 Running</td><td>Write Name</td><td>🥇 1st Prize</td></tr>
+<tr><td>🏏 Cricket</td><td>Team Name</td><td>🏆 Trophy</td></tr>
+<tr><td>🤼 Kabaddi</td><td>Team Name</td><td>🏆 Trophy</td></tr>
+<tr><td>🏐 Volleyball</td><td>Team Name</td><td>🏆 Trophy</td></tr>
+</table>
+</div>
+<div class="section">
+<a class="btn btn2" href="https://wa.me/919440449802?text=Hi! I want to join CPL THANDA competitions. Fee Rs.100">📞 Contact Organizer - 94404 49802</a>
+</div>
+<footer><p>CPL THANDA © 2026 | Our Village - Our Festival ❤️<br>Entry Fee ₹100 Only | Anyone Can Join!</p></footer>
 <script>
-function updateScore(){
-var t=document.getElementById('team').value||'TEAM BALU';
-var r=document.getElementById('runs').value||'0/0 (0.0)';
-var m=document.getElementById('msg').value||'మ్యాచ్ జరుగుతోంది...';
-document.getElementById('liveScore').innerHTML=t+'<br>'+r;
-document.getElementById('liveMsg').innerText=m;
-document.getElementById('lastUpdate').innerText=new Date().toLocaleString('en-IN');
+function sendWA(){
+let n=document.getElementById('name').value;
+let p=document.getElementById('phone').value;
+let g=document.getElementById('game').value;
+let t=document.getElementById('team').value;
+let pay=document.getElementById('pay').value;
+let m=document.getElementById('msg').value;
+if(!n||!p){alert('Bro! Name and Phone Number are required!');return;}
+let text="🏆 CPL THANDA REGISTRATION%0A%0A👤 Name: "+n+"%0A📱 Phone: "+p+"%0A🏆 Competition: "+g+"%0A👥 Team: "+t+"%0A💰 Fee: Rs.100 - "+pay+"%0A📝 Message: "+m;
+window.open("https://wa.me/919440449802?text="+text,"_blank");
 }
-</script></body></html>
+let teams=JSON.parse(localStorage.getItem('cplTeams')||'["Repalle Rock Stars - Captain: Ramesh","CPL Kings - Captain: Suresh"]');
+function showTeams(){
+document.getElementById('teamList').innerHTML=teams.map((t,i)=>'<div class="team"><span>🏏 '+t+'</span><b>#'+(i+1)+'</b></div>').join('');
+}
+function addTeam(){
+let t=document.getElementById('newTeam').value;
+let c=document.getElementById('captain').value;
+if(!t||!c){alert('Team Name and Captain Name required bro!');return;}
+teams.push(t+" - Captain: "+c);
+localStorage.setItem('cplTeams',JSON.stringify(teams));
+document.getElementById('newTeam').value='';document.getElementById('captain').value='';
+showTeams();alert('Super! Your Team Added! 🎉 Fee Rs.100 per player');
+}
+showTeams();
+</script>
+</body>
+</html>
