@@ -21,18 +21,16 @@ h3{color:#E65100;margin:15px 0 5px}
 .tag{display:inline-block;padding:4px 12px;border-radius:15px;font-size:13px;font-weight:bold;color:white}
 .t1{background:#E91E63}.t2{background:#2196F3}.t3{background:#4CAF50}.t4{background:#9C27B0}.t5{background:#FF5722}
 .fee{color:#E65100;font-weight:bold}
-table{width:100%;border-collapse:collapse;background:white;border-radius:12px;overflow:hidden;box-shadow:0 4px 12px rgba(0,0,0,0.1)}
-th{background:#4A148C;color:white;padding:12px}td{padding:12px;text-align:center;border-bottom:1px solid #eee}
 .btn{display:block;text-align:center;background:#25D366;color:white;padding:15px;border-radius:12px;text-decoration:none;font-weight:bold;font-size:18px;margin:12px 0}
 .btn2{background:#4A148C}
 input,select,textarea{width:100%;padding:13px;margin:8px 0;border:2px solid #ddd;border-radius:10px;font-size:16px}
 button{width:100%;background:#FF6B00;color:white;border:none;padding:15px;border-radius:12px;font-size:18px;font-weight:bold;cursor:pointer}
-.team{background:#fff;border:2px solid #FF9800;border-radius:12px;padding:12px;margin:8px 0;display:flex;justify-content:space-between;align-items:center}
+.team{background:#fff;border:2px solid #FF9800;border-radius:12px;padding:15px;margin:10px 0}
+.team b{font-size:18px}
+.players{font-size:14px;color:#555;margin-top:8px;line-height:1.6}
 .fee-box{background:#FFF3E0;border:2px dashed #FF6B00;border-radius:12px;padding:15px;text-align:center;margin:12px 0}
 .prize-card{background:white;border-radius:15px;padding:20px;margin-bottom:18px;box-shadow:0 4px 12px rgba(0,0,0,0.1);border-left:6px solid #FFD600}
 .prize-row{display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-bottom:1px solid #eee}
-.prize-row:last-child{border-bottom:none}
-.medal{font-size:22px}
 footer{background:#212121;color:white;text-align:center;padding:20px;font-size:14px}
 </style>
 </head>
@@ -52,111 +50,89 @@ footer{background:#212121;color:white;text-align:center;padding:20px;font-size:1
 
 <div class="section">
 <h2>💬 Join WhatsApp Group</h2>
-<p style="text-align:center">All updates, match timings and photos will be shared here!</p>
 <a class="btn" href="https://chat.whatsapp.com/LaTwknFVSb34UX2D9UMh08">💬 Join WhatsApp Group</a>
 </div>
 
 <div class="section" id="games">
 <h2>🏆 Village Competitions</h2>
-<div class="card"><h3>🌸 Rangoli Competition - ముగ్గుల పోటీ</h3><p><b>Time:</b> Sankranti Day, 7 AM Morning.</p><p class="fee">Entry Fee: ₹100 /-</p><span class="tag t1">Open for All Women</span></div>
-<div class="card"><h3>🏃 Running Race - పరుగు పందెం</h3><p><b>Categories:</b> Kids (5-10), Teens (10-15), Open. 100m & 200m Race.</p><p class="fee">Entry Fee: ₹100 /-</p><span class="tag t2">Open for All</span></div>
-<div class="card"><h3>🏏 Cricket Tournament - క్రికెట్</h3><p><b>Format:</b> 8 Overs - 11 Players per Team.</p><p class="fee">Entry Fee: ₹100 /- Per Person</p><span class="tag t3">Team Game</span></div>
-<div class="card"><h3>🤼 Kabaddi - కబడ్డీ</h3><p><b>Format:</b> 7 vs 7 - Village Style Kabaddi.</p><p class="fee">Entry Fee: ₹100 /- Per Person</p><span class="tag t4">Our Village Game</span></div>
-<div class="card"><h3>🏐 Volleyball - వాలీబాల్</h3><p><b>Format:</b> 6 vs 6 - League + Final.</p><p class="fee">Entry Fee: ₹100 /- Per Person</p><span class="tag t5">Evening Final</span></div>
+<div class="card"><h3>🌸 Rangoli - ముగ్గుల పోటీ</h3><p>Time: Sankranti Day, 7 AM</p><p class="fee">Entry Fee: ₹100 /-</p><span class="tag t1">Open for All Women</span></div>
+<div class="card"><h3>🏃 Running Race - పరుగు పందెం</h3><p>Categories: Kids, Teens, Open. 100m & 200m</p><p class="fee">Entry Fee: ₹100 /-</p><span class="tag t2">Open for All</span></div>
+<div class="card"><h3>🏏 Cricket - క్రికెట్</h3><p>Format: 8 Overs - 11 Players per Team.</p><p class="fee">Entry Fee: ₹100 /- Per Person</p><span class="tag t3">Team Game</span></div>
+<div class="card"><h3>🤼 Kabaddi - కబడ్డీ</h3><p>Format: 7 vs 7 - Village Style.</p><p class="fee">Entry Fee: ₹100 /- Per Person</p><span class="tag t4">Our Village Game</span></div>
+<div class="card"><h3>🏐 Volleyball - వాలీబాల్</h3><p>Format: 6 vs 6 - League + Final.</p><p class="fee">Entry Fee: ₹100 /- Per Person</p><span class="tag t5">Evening Final</span></div>
 </div>
 
 <div class="section" id="awards">
 <h2>🏆🎁 Awards & Prizes - బహుమతులు</h2>
-<p style="text-align:center">గెలిచిన వాళ్ళందరికీ బహుమతులు ఉంటాయి! 🔥</p>
-<div class="prize-card">
-<h3>🌸 ముగ్గుల పోటీ - Rangoli</h3>
-<div class="prize-row"><span><span class="medal">🥇</span> <b>1st Prize</b></span><span><b>🏆 Trophy + Gift</b></span></div>
-<div class="prize-row"><span><span class="medal">🥈</span> <b>2nd Prize</b></span><span><b>🎁 Gift</b></span></div>
-<div class="prize-row"><span><span class="medal">🥉</span> <b>3rd Prize</b></span><span><b>🎁 Gift</b></span></div>
-</div>
-<div class="prize-card">
-<h3>🏃 పరుగు పందెం - Running Race</h3>
-<div class="prize-row"><span><span class="medal">🥇</span> <b>1st Prize</b></span><span><b>🏅 Medal + Gift</b></span></div>
-<div class="prize-row"><span><span class="medal">🥈</span> <b>2nd Prize</b></span><span><b>🏅 Medal + Gift</b></span></div>
-<div class="prize-row"><span><span class="medal">🥉</span> <b>3rd Prize</b></span><span><b>🏅 Medal + Gift</b></span></div>
-</div>
-<div class="prize-card">
-<h3>🏏 క్రికెట్ - Cricket</h3>
-<div class="prize-row"><span><span class="medal">🏆</span> <b>WINNER</b></span><span><b>🏆 Trophy + Cash Prize</b></span></div>
-<div class="prize-row"><span><span class="medal">🥈</span> <b>RUNNER UP</b></span><span><b>🏆 Trophy + Cash Prize</b></span></div>
-</div>
-<div class="prize-card">
-<h3>🤼 కబడ్డీ - Kabaddi</h3>
-<div class="prize-row"><span><span class="medal">🏆</span> <b>WINNER</b></span><span><b>🏆 Trophy + Cash Prize</b></span></div>
-<div class="prize-row"><span><span class="medal">🥈</span> <b>RUNNER UP</b></span><span><b>🏆 Trophy + Cash Prize</b></span></div>
-</div>
-<div class="prize-card">
-<h3>🏐 వాలీబాల్ - Volleyball</h3>
-<div class="prize-row"><span><span class="medal">🏆</span> <b>WINNER</b></span><span><b>🏆 Trophy + Cash Prize</b></span></div>
-<div class="prize-row"><span><span class="medal">🥈</span> <b>RUNNER UP</b></span><span><b>🏆 Trophy + Cash Prize</b></span></div>
-</div>
+<div class="prize-card"><h3>🌸 ముగ్గుల పోటీ</h3>
+<div class="prize-row"><span>🥇 <b>1st Prize</b></span><span><b>🏆 Trophy + Gift</b></span></div>
+<div class="prize-row"><span>🥈 <b>2nd Prize</b></span><span><b>🎁 Gift</b></span></div>
+<div class="prize-row"><span>🥉 <b>3rd Prize</b></span><span><b>🎁 Gift</b></span></div></div>
+<div class="prize-card"><h3>🏃 పరుగు పందెం</h3>
+<div class="prize-row"><span>🥇 <b>1st Prize</b></span><span><b>🏅 Medal + Gift</b></span></div>
+<div class="prize-row"><span>🥈 <b>2nd Prize</b></span><span><b>🏅 Medal + Gift</b></span></div>
+<div class="prize-row"><span>🥉 <b>3rd Prize</b></span><span><b>🏅 Medal + Gift</b></span></div></div>
+<div class="prize-card"><h3>🏏 క్రికెట్</h3>
+<div class="prize-row"><span>🏆 <b>WINNER</b></span><span><b>🏆 Trophy + Cash Prize</b></span></div>
+<div class="prize-row"><span>🥈 <b>RUNNER UP</b></span><span><b>🏆 Trophy + Cash Prize</b></span></div></div>
+<div class="prize-card"><h3>🤼 కబడ్డీ</h3>
+<div class="prize-row"><span>🏆 <b>WINNER</b></span><span><b>🏆 Trophy + Cash Prize</b></span></div>
+<div class="prize-row"><span>🥈 <b>RUNNER UP</b></span><span><b>🏆 Trophy + Cash Prize</b></span></div></div>
+<div class="prize-card"><h3>🏐 వాలీబాల్</h3>
+<div class="prize-row"><span>🏆 <b>WINNER</b></span><span><b>🏆 Trophy + Cash Prize</b></span></div>
+<div class="prize-row"><span>🥈 <b>RUNNER UP</b></span><span><b>🏆 Trophy + Cash Prize</b></span></div></div>
 </div>
 
 <div class="section" id="register">
 <h2>📝 Registration Form - ₹100 Only</h2>
 <div class="card" style="border-left-color:#25D366">
 <div class="fee-box"><b>🎟️ Registration Fee: ₹100 /-</b><br>Fill form below and send on WhatsApp!</div>
-<label>👤 Your Name *</label>
-<input id="name" placeholder="Ex: Ramesh">
-<label>📱 Your Phone Number *</label>
-<input id="phone" placeholder="Enter Your Own Phone Number" type="tel">
+<label>👤 Your Name *</label><input id="name" placeholder="Ex: Ramesh">
+<label>📱 Your Phone Number *</label><input id="phone" placeholder="Enter Your Own Phone Number" type="tel">
 <label>🏆 Which Competition? *</label>
-<select id="game">
-<option>🌸 Rangoli Competition - ₹100</option>
-<option>🏃 Running Race - ₹100</option>
-<option>🏏 Cricket - ₹100</option>
-<option>🤼 Kabaddi - ₹100</option>
-<option>🏐 Volleyball - ₹100</option>
-</select>
-<label>👥 Team Name</label>
-<input id="team" placeholder="Ex: Repalle Rock Stars">
+<select id="game"><option>🌸 Rangoli Competition - ₹100</option><option>🏃 Running Race - ₹100</option><option>🏏 Cricket - ₹100</option><option>🤼 Kabaddi - ₹100</option><option>🏐 Volleyball - ₹100</option></select>
+<label>👥 Team Name</label><input id="team" placeholder="Ex: Repalle Rock Stars">
 <label>💰 Payment Status</label>
-<select id="pay">
-<option>Will Pay on Spot - Cash</option>
-<option>Already Paid</option>
-<option>Will Pay on PhonePe / Google Pay</option>
-</select>
+<select id="pay"><option>Will Pay on Spot - Cash</option><option>Already Paid</option><option>Will Pay on PhonePe / Google Pay</option></select>
 <textarea id="msg" rows="2" placeholder="Ex: Our team has 11 members"></textarea>
 <button onclick="sendWA()">💬 Register Now - Send on WhatsApp</button>
 </div>
 </div>
 
 <div class="section" id="teams">
-<h2>🏆 All Teams - Registered - టీమ్స్ యాడ్ చేసుకోండి</h2>
-<p style="text-align:center">నీ టీమ్ ని ఇక్కడే యాడ్ చేసుకో! Entry Fee ₹100 per player.</p>
+<h2>🏆 Teams + Players Registration</h2>
+<p style="text-align:center">టీమ్ పేరు + కెప్టెన్ + ఆటగాళ్ల పేర్లు అన్నీ ఇక్కడే రిజిస్టర్ చేసుకోండి!<br>Entry Fee ₹100 per player.</p>
 
-<h3>🏏 Cricket Teams - క్రికెట్ టీమ్స్</h3>
+<h3>🏏 Cricket Teams - 11 Players</h3>
 <div class="card">
-<label>🏏 Team Name</label>
-<input id="newCricket" placeholder="Ex: CPL Kings">
-<label>👑 Captain Name</label>
-<input id="capCricket" placeholder="Captain Name">
-<button onclick="addTeam('cricket')" style="background:#4A148C">➕ Add My Cricket Team</button>
+<label>🏏 Team Name *</label><input id="newCricket" placeholder="Ex: CPL Kings">
+<label>👑 Captain Name *</label><input id="capCricket" placeholder="Captain Name">
+<label>📱 Captain Phone Number *</label><input id="phoneCricket" placeholder="Captain Phone" type="tel">
+<label>👥 Players Names - ఒక్కో లైన్ లో ఒక్కో పేరు రాయండి *</label>
+<textarea id="playersCricket" rows="6" placeholder="Ex:&#10;1. Ramesh&#10;2. Suresh&#10;3. Ravi&#10;4. Kiran&#10;5. Mahesh&#10;... 11 మంది పేర్లు"></textarea>
+<button onclick="addTeamFull('cricket')" style="background:#4A148C">➕ Register My Cricket Team + Players</button>
 <div id="listCricket" style="margin-top:10px"></div>
 </div>
 
-<h3>🤼 Kabaddi Teams - కబడ్డీ టీమ్స్</h3>
+<h3>🤼 Kabaddi Teams - 7 Players</h3>
 <div class="card">
-<label>🤼 Team Name</label>
-<input id="newKabaddi" placeholder="Ex: Thanda Tigers">
-<label>👑 Captain Name</label>
-<input id="capKabaddi" placeholder="Captain Name">
-<button onclick="addTeam('kabaddi')" style="background:#9C27B0">➕ Add My Kabaddi Team</button>
+<label>🤼 Team Name *</label><input id="newKabaddi" placeholder="Ex: Thanda Tigers">
+<label>👑 Captain Name *</label><input id="capKabaddi" placeholder="Captain Name">
+<label>📱 Captain Phone Number *</label><input id="phoneKabaddi" placeholder="Captain Phone" type="tel">
+<label>👥 Players Names - ఒక్కో లైన్ లో ఒక్కో పేరు</label>
+<textarea id="playersKabaddi" rows="5" placeholder="Ex:&#10;1. Ravi&#10;2. Ramu&#10;3. Venky&#10;... 7 మంది పేర్లు"></textarea>
+<button onclick="addTeamFull('kabaddi')" style="background:#9C27B0">➕ Register My Kabaddi Team + Players</button>
 <div id="listKabaddi" style="margin-top:10px"></div>
 </div>
 
-<h3>🏐 Volleyball Teams - వాలీబాల్ టీమ్స్</h3>
+<h3>🏐 Volleyball Teams - 6 Players</h3>
 <div class="card">
-<label>🏐 Team Name</label>
-<input id="newVolley" placeholder="Ex: Repalle Smashers">
-<label>👑 Captain Name</label>
-<input id="capVolley" placeholder="Captain Name">
-<button onclick="addTeam('volleyball')" style="background:#FF5722">➕ Add My Volleyball Team</button>
+<label>🏐 Team Name *</label><input id="newVolley" placeholder="Ex: Repalle Smashers">
+<label>👑 Captain Name *</label><input id="capVolley" placeholder="Captain Name">
+<label>📱 Captain Phone Number *</label><input id="phoneVolley" placeholder="Captain Phone" type="tel">
+<label>👥 Players Names - ఒక్కో లైన్ లో ఒక్కో పేరు</label>
+<textarea id="playersVolley" rows="5" placeholder="Ex:&#10;1. Kiran&#10;2. Sai&#10;3. Nani&#10;... 6 మంది పేర్లు"></textarea>
+<button onclick="addTeamFull('volleyball')" style="background:#FF5722">➕ Register My Volleyball Team + Players</button>
 <div id="listVolley" style="margin-top:10px"></div>
 </div>
 </div>
@@ -173,21 +149,32 @@ let text="🏆 CPL THANDA REGISTRATION%0A%0A👤 Participant Name: "+n+"%0A📱 
 window.open("https://wa.me/919440449802?text="+text,"_blank");
 }
 let data={
-cricket: JSON.parse(localStorage.getItem('cplCricket')||'["Repalle Rock Stars - Captain: Ramesh","CPL Kings - Captain: Suresh"]'),
-kabaddi: JSON.parse(localStorage.getItem('cplKabaddi')||'["Thanda Tigers - Captain: Ravi"]'),
-volleyball: JSON.parse(localStorage.getItem('cplVolley')||'["Repalle Smashers - Captain: Kiran"]')
+cricket: JSON.parse(localStorage.getItem('cplCricketFull')||'[]'),
+kabaddi: JSON.parse(localStorage.getItem('cplKabaddiFull')||'[]'),
+volleyball: JSON.parse(localStorage.getItem('cplVolleyFull')||'[]')
 };
+if(data.cricket.length==0){data.cricket=[{team:"Repalle Rock Stars",cap:"Ramesh",phone:"",players:"Ramesh\nSuresh\nRavi\nKiran"}];}
 function showAll(){
-document.getElementById('listCricket').innerHTML=data.cricket.map((t,i)=>'<div class="team"><span>🏏 '+t+'</span><b>#'+(i+1)+'</b></div>').join('');
-document.getElementById('listKabaddi').innerHTML=data.kabaddi.map((t,i)=>'<div class="team"><span>🤼 '+t+'</span><b>#'+(i+1)+'</b></div>').join('');
-document.getElementById('listVolley').innerHTML=data.volleyball.map((t,i)=>'<div class="team"><span>🏐 '+t+'</span><b>#'+(i+1)+'</b></div>').join('');
+function render(list,icon){
+return list.map((t,i)=>'<div class="team"><b>'+icon+' '+t.team+'</b><br>👑 Captain: '+t.cap+' | 📱 '+t.phone+'<div class="players"><b>Players:</b><br>'+t.players.replace(/\n/g,'<br>')+'</div><span style="font-size:12px;color:#888">Team #'+(i+1)+'</span></div>').join('');
 }
-function addTeam(type){
-let map={cricket:['newCricket','capCricket','cplCricket'],kabaddi:['newKabaddi','capKabaddi','cplKabaddi'],volleyball:['newVolley','capVolley','cplVolley']};
-let ids=map[type];let t=document.getElementById(ids[0]).value;let c=document.getElementById(ids[1]).value;
-if(!t||!c){alert('Team Name and Captain Name required bro!');return;}
-data[type].push(t+" - Captain: "+c);localStorage.setItem(ids[2],JSON.stringify(data[type]));
-document.getElementById(ids[0]).value='';document.getElementById(ids[1]).value='';showAll();alert('Super! Your Team Added! 🎉 Fee Rs.100 per player');
+document.getElementById('listCricket').innerHTML=render(data.cricket,'🏏');
+document.getElementById('listKabaddi').innerHTML=render(data.kabaddi,'🤼');
+document.getElementById('listVolley').innerHTML=render(data.volleyball,'🏐');
+}
+function addTeamFull(type){
+let map={cricket:['newCricket','capCricket','phoneCricket','playersCricket','cplCricketFull','Cricket'],kabaddi:['newKabaddi','capKabaddi','phoneKabaddi','playersKabaddi','cplKabaddiFull','Kabaddi'],volleyball:['newVolley','capVolley','phoneVolley','playersVolley','cplVolleyFull','Volleyball']};
+let ids=map[type];
+let t=document.getElementById(ids[0]).value;let c=document.getElementById(ids[1]).value;let ph=document.getElementById(ids[2]).value;let pl=document.getElementById(ids[3]).value;
+if(!t||!c||!ph||!pl){alert('Team Name, Captain Name, Phone, Players Names అన్నీ రాయాలి బ్రో!');return;}
+let obj={team:t,cap:c,phone:ph,players:pl};
+data[type].push(obj);localStorage.setItem(ids[4],JSON.stringify(data[type]));
+document.getElementById(ids[0]).value='';document.getElementById(ids[1]).value='';document.getElementById(ids[2]).value='';document.getElementById(ids[3]).value='';
+showAll();
+// Also send on WhatsApp to organizer
+let text="🏆 CPL THANDA - TEAM REGISTRATION%0A%0A🏆 Game: "+ids[5]+"%0A👥 Team: "+t+"%0A👑 Captain: "+c+"%0A📱 Captain Phone: "+ph+"%0A👥 Players:%0A"+encodeURIComponent(pl)+"%0A💰 Fee: Rs.100 per player";
+window.open("https://wa.me/919440449802?text="+text,"_blank");
+alert('Super! Team + Players Registered! 🎉 WhatsApp లో కూడా వెళ్తుంది!');
 }
 showAll();
 </script>
