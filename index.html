@@ -86,8 +86,8 @@ footer{background:#212121;color:white;text-align:center;padding:20px;font-size:1
 <p style="font-size:13px">స్కోర్ అప్డేట్ చెయ్యడానికి PIN అవసరం. PIN తెలిసిన ఇద్దరికీ మాత్రమే Update అవుతుంది.</p>
 <label>🔑 Enter Admin PIN</label>
 <input id="adminPin" type="password" placeholder="Enter PIN - Admin 1 / Admin 2">
-<button onclick="adminLogin()" style="background:#D32F2F">🔓 Login to Update Score</button>
-<button onclick="adminLogout()" style="background:#666;margin-top:8px">🔒 Logout</button>
+<button type="button" onclick="adminLogin()" style="background:#D32F2F">🔓 Login to Update Score</button>
+<button type="button" onclick="adminLogout()" style="background:#666;margin-top:8px">🔒 Logout</button>
 <p id="adminStatus" style="text-align:center;font-weight:bold;color:#D32F2F;margin-top:8px">🔒 Locked - Only View Mode (అందరూ చూడొచ్చు, అప్డేట్ చెయ్యలేరు)</p>
 </div>
 
@@ -100,9 +100,9 @@ footer{background:#212121;color:white;text-align:center;padding:20px;font-size:1
 <div style="display:flex;gap:8px;margin-top:10px"><input id="t1Name" placeholder="Team 1 Name"><input id="t1Score" placeholder="Score Ex: 85/4"></div>
 <div style="display:flex;gap:8px"><input id="t2Name" placeholder="Team 2 Name"><input id="t2Score" placeholder="Score Ex: 60/2"></div>
 <input id="cricOvers" placeholder="Overs Ex: 6.2 / 10">
-<button onclick="updateCricket()" style="background:#4CAF50">🔄 Update Cricket Score</button>
+<button type="button" onclick="updateCricket()" style="background:#4CAF50">🔄 Update Cricket Score</button>
 </div>
-<button onclick="shareScore('Cricket')" class="share-btn">📤 Share Cricket Score on WhatsApp</button>
+<button type="button" onclick="shareScore('Cricket')" class="share-btn">📤 Share Cricket Score on WhatsApp</button>
 </div>
 
 <div class="score-card">
@@ -113,9 +113,9 @@ footer{background:#212121;color:white;text-align:center;padding:20px;font-size:1
 <div id="kabaddiEdit" style="display:none">
 <div style="display:flex;gap:8px;margin-top:10px"><input id="k1Name" placeholder="Team A Name"><input id="k1Score" placeholder="Points" type="number"></div>
 <div style="display:flex;gap:8px"><input id="k2Name" placeholder="Team B Name"><input id="k2Score" placeholder="Points" type="number"></div>
-<button onclick="updateKabaddi()" style="background:#9C27B0">🔄 Update Kabaddi Score</button>
+<button type="button" onclick="updateKabaddi()" style="background:#9C27B0">🔄 Update Kabaddi Score</button>
 </div>
-<button onclick="shareScore('Kabaddi')" class="share-btn">📤 Share Kabaddi Score</button>
+<button type="button" onclick="shareScore('Kabaddi')" class="share-btn">📤 Share Kabaddi Score</button>
 </div>
 
 <div class="score-card">
@@ -127,9 +127,9 @@ footer{background:#212121;color:white;text-align:center;padding:20px;font-size:1
 <div style="display:flex;gap:8px;margin-top:10px"><input id="v1Name" placeholder="Team A Name"><input id="v1Score" placeholder="Points" type="number"></div>
 <div style="display:flex;gap:8px"><input id="v2Name" placeholder="Team B Name"><input id="v2Score" placeholder="Points" type="number"></div>
 <input id="volSets" placeholder="Sets Ex: 1 - 0">
-<button onclick="updateVolley()" style="background:#FF5722">🔄 Update Volleyball Score</button>
+<button type="button" onclick="updateVolley()" style="background:#FF5722">🔄 Update Volleyball Score</button>
 </div>
-<button onclick="shareScore('Volleyball')" class="share-btn">📤 Share Volleyball Score</button>
+<button type="button" onclick="shareScore('Volleyball')" class="share-btn">📤 Share Volleyball Score</button>
 </div>
 
 <div class="score-card">
@@ -139,7 +139,7 @@ footer{background:#212121;color:white;text-align:center;padding:20px;font-size:1
 <input id="race1" placeholder="🥇 1st - Name + Time">
 <input id="race2" placeholder="🥈 2nd - Name + Time">
 <input id="race3" placeholder="🥉 3rd - Name + Time">
-<button onclick="updateRace()" style="background:#2196F3">🔄 Update Race Result</button>
+<button type="button" onclick="updateRace()" style="background:#2196F3">🔄 Update Race Result</button>
 </div>
 </div>
 
@@ -150,7 +150,7 @@ footer{background:#212121;color:white;text-align:center;padding:20px;font-size:1
 <input id="ran1" placeholder="🥇 1st - Name + Marks">
 <input id="ran2" placeholder="🥈 2nd - Name + Marks">
 <input id="ran3" placeholder="🥉 3rd - Name + Marks">
-<button onclick="updateRangoli()" style="background:#E91E63">🔄 Update Rangoli Result</button>
+<button type="button" onclick="updateRangoli()" style="background:#E91E63">🔄 Update Rangoli Result</button>
 </div>
 </div>
 </div>
@@ -168,9 +168,9 @@ footer{background:#212121;color:white;text-align:center;padding:20px;font-size:1
 <label>🏆 Game</label><select id="winGame"><option>Cricket</option><option>Kabaddi</option><option>Volleyball</option><option>Rangoli</option><option>Running Race</option></select>
 <label>🏆 Winner Team / Name</label><input id="winName" placeholder="Ex: PRC Kings">
 <label>🥈 Runner Team / Name</label><input id="runName" placeholder="Ex: PRC Tigers">
-<button onclick="updateWinner()">🏆 Update Winner</button>
+<button type="button" onclick="updateWinner()">🏆 Update Winner</button>
 </div>
-<button onclick="shareWinners()" class="share-btn">📤 Share Winners List on WhatsApp</button>
+<button type="button" onclick="shareWinners()" class="share-btn">📤 Share Winners List on WhatsApp</button>
 </div>
 
 <div class="section" id="awards">
@@ -197,7 +197,7 @@ footer{background:#212121;color:white;text-align:center;padding:20px;font-size:1
 <label class="check-box"><input type="checkbox" value="🏐 Volleyball" class="game-check"><span>🏐 వాలీబాల్</span></label>
 <label>👥 Team Name (ఉంటే)</label><input id="team" placeholder="Ex: PRC Kings">
 <textarea id="msg" rows="2" placeholder="Ex: నేను క్రికెట్ + కబడ్డీ లో ఆడతాను"></textarea>
-<button onclick="sendWA()">💬 Register Now - Get CPL ID + Send on WhatsApp</button>
+<button type="button" onclick="sendWA()">💬 Register Now - Get CPL ID + Send on WhatsApp</button>
 <div id="myIdBox"></div>
 </div>
 </div>
@@ -206,7 +206,7 @@ footer{background:#212121;color:white;text-align:center;padding:20px;font-size:1
 <h2>🔍 Check Your Registration - ID తో వెతకండి</h2>
 <div class="card" style="border-left-color:#4A148C">
 <label>🆔 Enter Your CPL ID *</label><input id="searchId" placeholder="Ex: CPL1001" style="text-transform:uppercase">
-<button onclick="searchById()" style="background:#4A148C">🔍 Check Details</button>
+<button type="button" onclick="searchById()" style="background:#4A148C">🔍 Check Details</button>
 <div id="searchResult"></div>
 <h3 style="margin-top:20px">📋 Registered Players List</h3>
 <div id="allPlayers"></div>
@@ -221,7 +221,7 @@ footer{background:#212121;color:white;text-align:center;padding:20px;font-size:1
 <label>👑 Captain Name *</label><input id="capCricket" placeholder="Captain Name">
 <label>📱 Captain Phone *</label><input id="phoneCricket" placeholder="Captain Phone" type="tel">
 <label>👥 Players Names *</label><textarea id="playersCricket" rows="6" placeholder="Ex:&#10;1. Ramesh&#10;2. Suresh&#10;... 11 మంది పేర్లు"></textarea>
-<button onclick="addTeamFull('cricket')" style="background:#4A148C">➕ Register My Cricket Team + Players</button>
+<button type="button" onclick="addTeamFull('cricket')" style="background:#4A148C">➕ Register My Cricket Team + Players</button>
 <div id="listCricket" style="margin-top:10px"></div></div>
 <h3>🤼 Kabaddi Team - 7 Players</h3>
 <div class="card" style="border-left-color:#9C27B0">
@@ -229,7 +229,7 @@ footer{background:#212121;color:white;text-align:center;padding:20px;font-size:1
 <label>👑 Captain Name *</label><input id="capKabaddi" placeholder="Captain Name">
 <label>📱 Captain Phone *</label><input id="phoneKabaddi" placeholder="Captain Phone" type="tel">
 <label>👥 Players Names</label><textarea id="playersKabaddi" rows="5" placeholder="Ex:&#10;1. Ravi&#10;... 7 మంది పేర్లు"></textarea>
-<button onclick="addTeamFull('kabaddi')" style="background:#9C27B0">➕ Register My Kabaddi Team + Players</button>
+<button type="button" onclick="addTeamFull('kabaddi')" style="background:#9C27B0">➕ Register My Kabaddi Team + Players</button>
 <div id="listKabaddi" style="margin-top:10px"></div></div>
 <h3>🏐 Volleyball Team - 6 Players</h3>
 <div class="card" style="border-left-color:#FF5722">
@@ -237,7 +237,7 @@ footer{background:#212121;color:white;text-align:center;padding:20px;font-size:1
 <label>👑 Captain Name *</label><input id="capVolley" placeholder="Captain Name">
 <label>📱 Captain Phone *</label><input id="phoneVolley" placeholder="Captain Phone" type="tel">
 <label>👥 Players Names</label><textarea id="playersVolley" rows="5" placeholder="Ex:&#10;1. Kiran&#10;... 6 మంది పేర్లు"></textarea>
-<button onclick="addTeamFull('volleyball')" style="background:#FF5722">➕ Register My Volleyball Team + Players</button>
+<button type="button" onclick="addTeamFull('volleyball')" style="background:#FF5722">➕ Register My Volleyball Team + Players</button>
 <div id="listVolley" style="margin-top:10px"></div></div>
 </div>
 
@@ -246,8 +246,8 @@ footer{background:#212121;color:white;text-align:center;padding:20px;font-size:1
 <div class="card" style="border-left-color:#FF9800">
 <div id="teamSummary"></div>
 <div id="fullTeamList"></div>
-<button onclick="shareFullList()" class="share-btn">📤 Share Full Team List on WhatsApp</button>
-<button onclick="shareCountOnly()" class="small-btn">📊 Share Only Count</button>
+<button type="button" onclick="shareFullList()" class="share-btn">📤 Share Full Team List on WhatsApp</button>
+<button type="button" onclick="shareCountOnly()" class="small-btn">📊 Share Only Count</button>
 </div>
 </div>
 
@@ -256,11 +256,14 @@ footer{background:#212121;color:white;text-align:center;padding:20px;font-size:1
 </div>
 <footer><p>Organizer: 94404 49802<br>CHINNA PRC THANDA PREMIER LEAGUE (CPL) © 2026 | Our Village - Our Festival ❤️<br>FREE ENTRY | Anyone Can Join!</p></footer>
 <script>
-let allRegs = JSON.parse(localStorage.getItem('cplRegs')||'[]');
+let allRegs = [];
+try{ allRegs = JSON.parse(localStorage.getItem('cplRegs')||'[]'); }catch(e){ allRegs=[]; }
 let counter = parseInt(localStorage.getItem('cplCounter')||'1000');
 let teamCounter = parseInt(localStorage.getItem('cplTeamCounter')||'0');
-let scores = JSON.parse(localStorage.getItem('cplScores')||'{}');
-let winners = JSON.parse(localStorage.getItem('cplWinners')||'{}');
+let scores = {};
+try{ scores = JSON.parse(localStorage.getItem('cplScores')||'{}'); }catch(e){ scores={}; }
+let winners = {};
+try{ winners = JSON.parse(localStorage.getItem('cplWinners')||'{}'); }catch(e){ winners={}; }
 let isAdmin = false;
 function adminLogin(){
 let pin = document.getElementById('adminPin').value.trim();
@@ -279,10 +282,4 @@ alert('Welcome Admin! ✅ ఇప్పుడు స్కోర్ అప్డ�
 }
 function adminLogout(){
 isAdmin = false;
-document.getElementById('adminPin').value='';
-document.getElementById('adminStatus').innerHTML = '🔒 Locked - Only View Mode';
-document.getElementById('adminStatus').style.color = '#D32F2F';
-document.getElementById('cricketEdit').style.display = 'none';
-document.getElementById('kabaddiEdit').style.display = 'none';
-document.getElementById('volleyEdit').style.display = 'none';
-document.getElementById('raceEdit').
+document.getElement
