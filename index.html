@@ -12,7 +12,7 @@ header h1{font-size:36px;line-height:1.2}header p{font-size:18px;margin-top:8px}
 .badge{display:inline-block;background:white;color:#FF6B00;padding:6px 18px;border-radius:20px;font-weight:bold;margin-top:12px}
 .fee-badge{display:inline-block;background:#FFD600;color:#000;padding:8px 22px;border-radius:25px;font-weight:bold;font-size:18px;margin-top:12px}
 .nav{background:#4A148C;color:white;text-align:center;padding:12px;position:sticky;top:0;z-index:10}
-.nav a{color:white;text-decoration:none;margin:0 8px;font-weight:bold;font-size:14px}
+.nav a{color:white;text-decoration:none;margin:0 5px;font-weight:bold;font-size:12px}
 .section{max-width:900px;margin:20px auto;padding:0 15px}
 h2{text-align:center;color:#4A148C;font-size:28px;margin:25px 0 15px}
 h3{color:#E65100;margin:15px 0 5px}
@@ -38,6 +38,16 @@ footer{background:#212121;color:white;text-align:center;padding:20px;font-size:1
 .id-box{background:#4A148C;color:white;padding:20px;border-radius:15px;text-align:center;margin:12px 0}
 .id-box h2{color:#FFD600;font-size:32px;margin:5px 0}
 .search-result{background:#E8F5E9;border:2px solid #4CAF50;border-radius:12px;padding:15px;margin-top:12px;line-height:1.8}
+.count-badge{display:inline-block;background:#4A148C;color:white;padding:4px 12px;border-radius:20px;font-size:13px;font-weight:bold;margin-left:8px}
+.share-btn{background:#25D366;margin-top:10px}
+.small-btn{background:#2196F3;padding:10px;font-size:14px;margin-top:8px}
+.score-card{background:#212121;color:white;border-radius:15px;padding:20px;margin-bottom:18px;box-shadow:0 4px 12px rgba(0,0,0,0.2)}
+.score-row{display:flex;justify-content:space-between;align-items:center;padding:12px 0;border-bottom:1px solid #444}
+.score-team{font-size:18px;font-weight:bold}
+.score-num{font-size:28px;font-weight:bold;color:#FFD600}
+.live-dot{display:inline-block;width:12px;height:12px;background:#FF0000;border-radius:50%;margin-right:6px}
+.winner-box{background:linear-gradient(135deg,#FFD600,#FF9800);border-radius:15px;padding:20px;text-align:center;margin-bottom:18px;color:#000}
+.winner-box h3{color:#000;font-size:22px}
 </style>
 </head>
 <body>
@@ -48,16 +58,16 @@ footer{background:#212121;color:white;text-align:center;padding:20px;font-size:1
 <div class="fee-badge">🎉 FREE ENTRY • Anyone Can Join!</div>
 </header>
 <div class="nav">
-<a href="#games">🏆 Competitions</a>
-<a href="#awards">🎁 Awards</a>
-<a href="#register">📝 Registration</a>
+<a href="#games">🏆 Games</a>
+<a href="#scoreboard">📊 Score</a>
+<a href="#winners">🏆 Winners</a>
+<a href="#register">📝 Register</a>
 <a href="#checkid">🔍 Check ID</a>
-<a href="#teams">🏏 Team Forming</a>
+<a href="#teams">🏏 Teams</a>
 </div>
 <div class="section">
 <h2>💬 Join WhatsApp Group</h2>
 <a class="btn" href="https://chat.whatsapp.com/LaTwknFVSb34UX2D9UMh08">💬 Join WhatsApp Group - CPL CRICKET</a>
-<p style="text-align:center;font-size:13px;color:#666">లింక్ మీద క్లిక్ చేస్తే మన ఊరి CPL CRICKET గ్రూప్ లో యాడ్ అవుతారు</p>
 </div>
 
 <div class="section" id="games">
@@ -69,24 +79,105 @@ footer{background:#212121;color:white;text-align:center;padding:20px;font-size:1
 <div class="card"><h3>🏐 5. Volleyball - వాలీబాల్</h3><p><b>Format:</b> 6 vs 6 - League + Final</p><span class="tag t5">Evening Final</span></div>
 </div>
 
+<!-- SCOREBOARD -->
+<div class="section" id="scoreboard">
+<h2>📊 Live Score Board - స్కోర్ బోర్డు</h2>
+<p style="text-align:center">మ్యాచ్ జరుగుతున్నప్పుడు ఇక్కడ స్కోర్ అప్డేట్ అవుతుంది!</p>
+
+<div class="score-card">
+<h3 style="color:#FFD600">🏏 Cricket - Live Score</h3>
+<div class="score-row"><span class="score-team">PRC Kings</span><span class="score-num" id="cric1">0 / 0</span></div>
+<div class="score-row"><span class="score-team">PRC Tigers</span><span class="score-num" id="cric2">0 / 0</span></div>
+<p style="font-size:13px;color:#aaa;margin-top:8px"><span class="live-dot"></span><span id="cricStatus">Match Yet To Start</span> | Overs: <span id="cricOver">0.0 / 10</span></p>
+<div style="display:flex;gap:8px;margin-top:10px"><input id="t1Name" placeholder="Team 1 Name" style="flex:1"><input id="t1Score" placeholder="Score Ex: 85/4" style="flex:1"></div>
+<div style="display:flex;gap:8px"><input id="t2Name" placeholder="Team 2 Name" style="flex:1"><input id="t2Score" placeholder="Score Ex: 60/2" style="flex:1"></div>
+<input id="cricOvers" placeholder="Overs Ex: 6.2 / 10">
+<button onclick="updateCricket()" style="background:#4CAF50">🔄 Update Cricket Score</button>
+<button onclick="shareScore('Cricket')" class="share-btn">📤 Share Cricket Score on WhatsApp</button>
+</div>
+
+<div class="score-card">
+<h3 style="color:#FFD600">🤼 Kabaddi - Live Score</h3>
+<div class="score-row"><span class="score-team" id="kab1Name">Team A</span><span class="score-num" id="kab1">0</span></div>
+<div class="score-row"><span class="score-team" id="kab2Name">Team B</span><span class="score-num" id="kab2">0</span></div>
+<p style="font-size:13px;color:#aaa" id="kabStatus">Match Yet To Start</p>
+<div style="display:flex;gap:8px;margin-top:10px"><input id="k1Name" placeholder="Team A Name"><input id="k1Score" placeholder="Points" type="number"></div>
+<div style="display:flex;gap:8px"><input id="k2Name" placeholder="Team B Name"><input id="k2Score" placeholder="Points" type="number"></div>
+<button onclick="updateKabaddi()" style="background:#9C27B0">🔄 Update Kabaddi Score</button>
+<button onclick="shareScore('Kabaddi')" class="share-btn">📤 Share Kabaddi Score</button>
+</div>
+
+<div class="score-card">
+<h3 style="color:#FFD600">🏐 Volleyball - Live Score</h3>
+<div class="score-row"><span class="score-team" id="vol1Name">Team A</span><span class="score-num" id="vol1">0</span></div>
+<div class="score-row"><span class="score-team" id="vol2Name">Team B</span><span class="score-num" id="vol2">0</span></div>
+<p style="font-size:13px;color:#aaa" id="volStatus">Sets: 0 - 0 | Match Yet To Start</p>
+<div style="display:flex;gap:8px;margin-top:10px"><input id="v1Name" placeholder="Team A Name"><input id="v1Score" placeholder="Points" type="number"></div>
+<div style="display:flex;gap:8px"><input id="v2Name" placeholder="Team B Name"><input id="v2Score" placeholder="Points" type="number"></div>
+<input id="volSets" placeholder="Sets Ex: 1 - 0">
+<button onclick="updateVolley()" style="background:#FF5722">🔄 Update Volleyball Score</button>
+<button onclick="shareScore('Volleyball')" class="share-btn">📤 Share Volleyball Score</button>
+</div>
+
+<div class="score-card">
+<h3 style="color:#FFD600">🏃 Running Race - Results</h3>
+<div id="raceResults"><p style="color:#aaa">ఇంకా రేస్ జరగలేదు - రిజల్ట్ వచ్చాక ఇక్కడ పెడతాం</p></div>
+<input id="race1" placeholder="🥇 1st - Name + Time Ex: Ramesh - 12 Sec">
+<input id="race2" placeholder="🥈 2nd - Name + Time">
+<input id="race3" placeholder="🥉 3rd - Name + Time">
+<button onclick="updateRace()" style="background:#2196F3">🔄 Update Race Result</button>
+</div>
+
+<div class="score-card">
+<h3 style="color:#FFD600">🌸 Rangoli - Results / Marks</h3>
+<div id="rangoliResults"><p style="color:#aaa">ఇంకా పోటీ జరగలేదు - రిజల్ట్ వచ్చాక ఇక్కడ పెడతాం</p></div>
+<input id="ran1" placeholder="🥇 1st - Name + Marks">
+<input id="ran2" placeholder="🥈 2nd - Name + Marks">
+<input id="ran3" placeholder="🥉 3rd - Name + Marks">
+<button onclick="updateRangoli()" style="background:#E91E63">🔄 Update Rangoli Result</button>
+</div>
+</div>
+
+<!-- WINNERS -->
+<div class="section" id="winners">
+<h2>🏆 Winners List - విజేతలు</h2>
+<p style="text-align:center">మ్యాచ్ అయిపోయాక ఇక్కడ విన్నర్ పేర్లు వస్తాయి!</p>
+<div id="winnersBox">
+<div class="winner-box"><h3>🏏 Cricket Winner</h3><p id="winCricket" style="font-size:18px;font-weight:bold">⏳ Match Pending...</p></div>
+<div class="winner-box"><h3>🤼 Kabaddi Winner</h3><p id="winKabaddi" style="font-size:18px;font-weight:bold">⏳ Match Pending...</p></div>
+<div class="winner-box"><h3>🏐 Volleyball Winner</h3><p id="winVolley" style="font-size:18px;font-weight:bold">⏳ Match Pending...</p></div>
+<div class="winner-box"><h3>🌸 Rangoli Winner</h3><p id="winRangoli" style="font-size:18px;font-weight:bold">⏳ Match Pending...</p></div>
+<div class="winner-box"><h3>🏃 Running Race Winner</h3><p id="winRace" style="font-size:18px;font-weight:bold">⏳ Match Pending...</p></div>
+</div>
+<div class="card">
+<h3>✏️ Organizer Only - Winner Update</h3>
+<p style="font-size:13px;color:#666">మ్యాచ్ అయ్యాక విన్నర్ పేరు ఇక్కడ కొట్టి Update చెయ్యండి</p>
+<label>🏆 Game</label><select id="winGame"><option>Cricket</option><option>Kabaddi</option><option>Volleyball</option><option>Rangoli</option><option>Running Race</option></select>
+<label>🏆 Winner Team / Name</label><input id="winName" placeholder="Ex: PRC Kings">
+<label>🥈 Runner Team / Name</label><input id="runName" placeholder="Ex: PRC Tigers">
+<button onclick="updateWinner()">🏆 Update Winner</button>
+<button onclick="shareWinners()" class="share-btn">📤 Share Winners List on WhatsApp</button>
+</div>
+</div>
+
 <div class="section" id="awards">
 <h2>🏆🎁 Winner & Runner Prizes</h2>
-<div class="prize-card"><h3>🌸 ముగ్గుల పోటీ</h3><div class="prize-row"><span>🥇 <b>WINNER - 1st Prize</b></span><span><b>🏆 Trophy + Gift</b></span></div><div class="prize-row"><span>🥈 <b>RUNNER - 2nd Prize</b></span><span><b>🎁 Gift</b></span></div><div class="prize-row"><span>🥉 <b>3rd Prize</b></span><span><b>🎁 Gift</b></span></div></div>
-<div class="prize-card"><h3>🏃 పరుగు పందెం</h3><div class="prize-row"><span>🥇 <b>WINNER - 1st Prize</b></span><span><b>🏅 Medal + Gift</b></span></div><div class="prize-row"><span>🥈 <b>RUNNER - 2nd Prize</b></span><span><b>🏅 Medal + Gift</b></span></div><div class="prize-row"><span>🥉 <b>3rd Prize</b></span><span><b>🏅 Medal + Gift</b></span></div></div>
-<div class="prize-card"><h3>🏏 క్రికెట్</h3><div class="prize-row"><span>🏆 <b>WINNER</b></span><span><b>🏆 Trophy + Cash Prize</b></span></div><div class="prize-row"><span>🥈 <b>RUNNER UP</b></span><span><b>🏆 Trophy + Cash Prize</b></span></div><div class="prize-row"><span>⭐ <b>Best Player</b></span><span><b>🏅 Medal + Gift</b></span></div></div>
-<div class="prize-card"><h3>🤼 కబడ్డీ</h3><div class="prize-row"><span>🏆 <b>WINNER</b></span><span><b>🏆 Trophy + Cash Prize</b></span></div><div class="prize-row"><span>🥈 <b>RUNNER UP</b></span><span><b>🏆 Trophy + Cash Prize</b></span></div><div class="prize-row"><span>⭐ <b>Best Raider</b></span><span><b>🏅 Medal + Gift</b></span></div></div>
-<div class="prize-card"><h3>🏐 వాలీబాల్</h3><div class="prize-row"><span>🏆 <b>WINNER</b></span><span><b>🏆 Trophy + Cash Prize</b></span></div><div class="prize-row"><span>🥈 <b>RUNNER UP</b></span><span><b>🏆 Trophy + Cash Prize</b></span></div><div class="prize-row"><span>⭐ <b>Best Player</b></span><span><b>🏅 Medal + Gift</b></span></div></div>
+<div class="prize-card"><h3>🌸 ముగ్గుల పోటీ</h3><div class="prize-row"><span>🥇 <b>WINNER</b></span><span><b>🏆 Trophy + Gift</b></span></div><div class="prize-row"><span>🥈 <b>RUNNER</b></span><span><b>🎁 Gift</b></span></div><div class="prize-row"><span>🥉 <b>3rd Prize</b></span><span><b>🎁 Gift</b></span></div></div>
+<div class="prize-card"><h3>🏃 పరుగు పందెం</h3><div class="prize-row"><span>🥇 <b>WINNER</b></span><span><b>🏅 Medal + Gift</b></span></div><div class="prize-row"><span>🥈 <b>RUNNER</b></span><span><b>🏅 Medal + Gift</b></span></div><div class="prize-row"><span>🥉 <b>3rd Prize</b></span><span><b>🏅 Medal + Gift</b></span></div></div>
+<div class="prize-card"><h3>🏏 క్రికెట్</h3><div class="prize-row"><span>🏆 <b>WINNER</b></span><span><b>🏆 Trophy + Cash Prize</b></span></div><div class="prize-row"><span>🥈 <b>RUNNER UP</b></span><span><b>🏆 Trophy + Cash Prize</b></span></div></div>
+<div class="prize-card"><h3>🤼 కబడ్డీ</h3><div class="prize-row"><span>🏆 <b>WINNER</b></span><span><b>🏆 Trophy + Cash Prize</b></span></div><div class="prize-row"><span>🥈 <b>RUNNER UP</b></span><span><b>🏆 Trophy + Cash Prize</b></span></div></div>
+<div class="prize-card"><h3>🏐 వాలీబాల్</h3><div class="prize-row"><span>🏆 <b>WINNER</b></span><span><b>🏆 Trophy + Cash Prize</b></span></div><div class="prize-row"><span>🥈 <b>RUNNER UP</b></span><span><b>🏆 Trophy + Cash Prize</b></span></div></div>
 </div>
 
 <div class="section" id="register">
-<h2>📝 Registration Process</h2>
-<div class="note">📌 <b>గమనిక:</b> ఏ ఆటలో పాల్గొనాలి అనుకుంటే ఆ ఆటకి విడివిడిగా రిజిస్ట్రేషన్ చేసుకోవాలి.<br>రిజిస్టర్ అయ్యాక మీకు ఒక <b>CPL ID</b> వస్తుంది. ఆ ID ని గుర్తుపెట్టుకోండి!</div>
+<h2>📝 Individual Registration</h2>
+<div class="note">📌 ఏ ఆటలో పాల్గొనాలి అనుకుంటే ఆ ఆటకి విడివిడిగా రిజిస్ట్రేషన్ చేసుకోవాలి. రిజిస్టర్ అయ్యాక <b>CPL ID</b> వస్తుంది.</div>
 <div class="card" style="border-left-color:#25D366">
-<div class="fee-box"><b>🎉 FREE ENTRY - No Fee!</b><br>Fill form below and send on WhatsApp to confirm your slot!</div>
+<div class="fee-box"><b>🎉 FREE ENTRY - No Fee!</b></div>
 <label>👤 Your Name *</label><input id="name" placeholder="Ex: Ramesh">
 <label>📱 Your Phone Number *</label><input id="phone" placeholder="Enter Your Own Phone Number" type="tel">
-<label>🏆 ఏ ఏ ఆటల్లో పాల్గొంటారు? టిక్ పెట్టండి *</label>
-<label class="check-box"><input type="checkbox" value="🌸 Rangoli Competition" class="game-check"><span>🌸 ముగ్గుల పోటీ</span></label>
+<label>🏆 ఏ ఏ ఆటల్లో పాల్గొంటారు? *</label>
+<label class="check-box"><input type="checkbox" value="🌸 Rangoli" class="game-check"><span>🌸 ముగ్గుల పోటీ</span></label>
 <label class="check-box"><input type="checkbox" value="🏃 Running Race" class="game-check"><span>🏃 పరుగు పందెం</span></label>
 <label class="check-box"><input type="checkbox" value="🏏 Cricket" class="game-check"><span>🏏 క్రికెట్ - 10 Overs</span></label>
 <label class="check-box"><input type="checkbox" value="🤼 Kabaddi" class="game-check"><span>🤼 కబడ్డీ</span></label>
@@ -101,7 +192,6 @@ footer{background:#212121;color:white;text-align:center;padding:20px;font-size:1
 <div class="section" id="checkid">
 <h2>🔍 Check Your Registration - ID తో వెతకండి</h2>
 <div class="card" style="border-left-color:#4A148C">
-<p style="text-align:center">మీ CPL ID కొట్టండి - మీ డీటెయిల్స్ ఓపెన్ అవుతాయి!</p>
 <label>🆔 Enter Your CPL ID *</label><input id="searchId" placeholder="Ex: CPL1001" style="text-transform:uppercase">
 <button onclick="searchById()" style="background:#4A148C">🔍 Check Details</button>
 <div id="searchResult"></div>
@@ -111,8 +201,7 @@ footer{background:#212121;color:white;text-align:center;padding:20px;font-size:1
 </div>
 
 <div class="section" id="teams">
-<h2>🏆 Team Forming + Players Registration</h2>
-<p style="text-align:center">టీమ్ మొత్తాన్ని ఇక్కడే ఫామ్ చేసుకోండి!<br>ప్రతి ఆటకి విడివిడిగా టీమ్ రిజిస్ట్రేషన్ చేసుకోవాలి.</p>
+<h2>🏆 Team Wise Registration</h2>
 <h3>🏏 Cricket Team - 11 Players</h3>
 <div class="card" style="border-left-color:#4A148C">
 <label>🏏 Team Name *</label><input id="newCricket" placeholder="Ex: PRC Kings">
@@ -139,60 +228,9 @@ footer{background:#212121;color:white;text-align:center;padding:20px;font-size:1
 <div id="listVolley" style="margin-top:10px"></div></div>
 </div>
 
-<div class="section">
-<a class="btn btn2" href="https://wa.me/919440449802?text=Hi! I want to join CHINNA PRC THANDA PREMIER LEAGUE CPL competitions. FREE ENTRY">📞 Contact Organizer - 94404 49802</a>
-</div>
-<footer><p>Organizer: 94404 49802<br>CHINNA PRC THANDA PREMIER LEAGUE (CPL) © 2026 | Our Village - Our Festival ❤️<br>FREE ENTRY | Anyone Can Join!</p></footer>
-<script>
-let allRegs = JSON.parse(localStorage.getItem('cplRegs')||'[]');
-let counter = parseInt(localStorage.getItem('cplCounter')||'1000');
-
-function sendWA(){
-let n=document.getElementById('name').value.trim();let p=document.getElementById('phone').value.trim();let t=document.getElementById('team').value.trim();let m=document.getElementById('msg').value.trim();
-let checked=document.querySelectorAll('.game-check:checked');
-if(!n||!p){alert('Please enter Your Name and Your Phone Number!');return;}
-if(checked.length==0){alert('దయచేసి కనీసం ఒక్క ఆటనైనా టిక్ పెట్టండి!');return;}
-let games=Array.from(checked).map(c=>c.value).join(', ');
-counter++; localStorage.setItem('cplCounter', counter);
-let newId = 'CPL' + counter;
-let obj={id:newId, name:n, phone:p, games:games, team:t, msg:m, date:new Date().toLocaleDateString('en-IN')};
-allRegs.push(obj); localStorage.setItem('cplRegs', JSON.stringify(allRegs));
-document.getElementById('myIdBox').innerHTML='<div class="id-box"><p>🎉 Registration Successful!</p><p>మీ CPL ID:</p><h2>'+newId+'</h2><p>ఈ ID ని స్క్రీన్ షాట్ తీసి పెట్టుకోండి!</p></div>';
-showAllPlayers();
-let text="🏆 CHINNA PRC THANDA PREMIER LEAGUE (CPL) REGISTRATION%0A%0A🆔 CPL ID: "+newId+"%0A👤 Name: "+n+"%0A📱 Phone: "+p+"%0A🏆 Competitions: "+games+"%0A👥 Team: "+t+"%0A🎉 Entry: FREE%0A📝 Message: "+m;
-window.open("https://wa.me/919440449802?text="+text,"_blank");
-}
-function searchById(){
-let q=document.getElementById('searchId').value.trim().toUpperCase();
-if(!q){alert('ID కొట్టండి బ్రో! Ex: CPL1001');return;}
-let found = allRegs.find(r=>r.id===q);
-let box=document.getElementById('searchResult');
-if(found){
-box.innerHTML='<div class="search-result"><h3>✅ Found! '+found.id+'</h3><b>👤 Name:</b> '+found.name+'<br><b>📱 Phone:</b> '+found.phone+'<br><b>🏆 Games:</b> '+found.games+'<br><b>👥 Team:</b> '+(found.team||'-')+'<br><b>📅 Date:</b> '+found.date+'<br><b>🎉 Status:</b> Registered ✅</div>';
-}else{
-box.innerHTML='<div class="search-result" style="background:#FFEBEE;border-color:#F44336"><b>❌ ID దొరకలేదు!</b><br>ID సరిగ్గా కొట్టారో చెక్ చెయ్యండి. Ex: CPL1001<br>ఈ ఫోన్ లో రిజిస్టర్ చేసినవి మాత్రమే కనిపిస్తాయి.</div>';
-}
-}
-function showAllPlayers(){
-let box=document.getElementById('allPlayers');
-if(allRegs.length==0){box.innerHTML='<p style="color:#888">ఇంకా ఎవరూ రిజిస్టర్ అవ్వలేదు</p>';return;}
-box.innerHTML=allRegs.map(r=>'<div style="background:#FFF8E1;border:1px solid #FFD600;border-radius:10px;padding:10px;margin:6px 0"><b>🆔 '+r.id+'</b> - '+r.name+' | 📱 '+r.phone+'<br><span style="font-size:13px">'+r.games+' | Team: '+(r.team||'-')+'</span></div>').join('');
-}
-let data={cricket:JSON.parse(localStorage.getItem('prcCricketFull')||'[]'),kabaddi:JSON.parse(localStorage.getItem('prcKabaddiFull')||'[]'),volleyball:JSON.parse(localStorage.getItem('prcVolleyFull')||'[]')};
-if(data.cricket.length==0){data.cricket=[{team:"PRC Kings",cap:"Ramesh",phone:"",players:"Ramesh\nSuresh\nRavi\nKiran"}];}
-function showAll(){
-function render(list,icon){return list.map((t,i)=>'<div class="team"><b>'+icon+' '+t.team+'</b><br>👑 Captain: '+t.cap+' | 📱 '+t.phone+'<div class="players"><b>Players:</b><br>'+t.players.replace(/\n/g,'<br>')+'</div><span style="font-size:12px;color:#888">Team #'+(i+1)+'</span></div>').join('');}
-document.getElementById('listCricket').innerHTML=render(data.cricket,'🏏');document.getElementById('listKabaddi').innerHTML=render(data.kabaddi,'🤼');document.getElementById('listVolley').innerHTML=render(data.volleyball,'🏐');
-}
-function addTeamFull(type){
-let map={cricket:['newCricket','capCricket','phoneCricket','playersCricket','prcCricketFull','Cricket'],kabaddi:['newKabaddi','capKabaddi','phoneKabaddi','playersKabaddi','prcKabaddiFull','Kabaddi'],volleyball:['newVolley','capVolley','phoneVolley','playersVolley','prcVolleyFull','Volleyball']};
-let ids=map[type];let t=document.getElementById(ids[0]).value;let c=document.getElementById(ids[1]).value;let ph=document.getElementById(ids[2]).value;let pl=document.getElementById(ids[3]).value;
-if(!t||!c||!ph||!pl){alert('Team Name, Captain Name, Phone, Players Names అన్నీ రాయాలి బ్రో!');return;}
-let obj={team:t,cap:c,phone:ph,players:pl};data[type].push(obj);localStorage.setItem(ids[4],JSON.stringify(data[type]));
-document.getElementById(ids[0]).value='';document.getElementById(ids[1]).value='';document.getElementById(ids[2]).value='';document.getElementById(ids[3]).value='';showAll();
-let text="🏆 CHINNA PRC THANDA PREMIER LEAGUE (CPL) - TEAM REGISTRATION%0A%0A🏆 Game: "+ids[5]+"%0A👥 Team: "+t+"%0A👑 Captain: "+c+"%0A📱 Captain Phone: "+ph+"%0A👥 Players:%0A"+encodeURIComponent(pl)+"%0A🎉 Entry: FREE";
-window.open("https://wa.me/919440449802?text="+text,"_blank");alert('Super! Team + Players Registered! 🎉');}
-showAll(); showAllPlayers();
-</script>
-</body>
-</html>
+<div class="section" id="teamlist">
+<h2>📋 Team Wise List - ఏ టీమ్ లో ఎంతమంది</h2>
+<div class="card" style="border-left-color:#FF9800">
+<div id="teamSummary"></div>
+<div id="fullTeamList"></div>
+<button onclick="shareFullList()" class="share
