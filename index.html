@@ -12,7 +12,7 @@ header h1{font-size:36px;line-height:1.2}header p{font-size:18px;margin-top:8px}
 .badge{display:inline-block;background:white;color:#FF6B00;padding:6px 18px;border-radius:20px;font-weight:bold;margin-top:12px}
 .fee-badge{display:inline-block;background:#FFD600;color:#000;padding:8px 22px;border-radius:25px;font-weight:bold;font-size:18px;margin-top:12px}
 .nav{background:#4A148C;color:white;text-align:center;padding:12px;position:sticky;top:0;z-index:10}
-.nav a{color:white;text-decoration:none;margin:0 8px;font-weight:bold;font-size:14px}
+.nav a{color:white;text-decoration:none;margin:0 6px;font-weight:bold;font-size:13px}
 .section{max-width:900px;margin:20px auto;padding:0 15px}
 h2{text-align:center;color:#4A148C;font-size:28px;margin:25px 0 15px}
 h3{color:#E65100;margin:15px 0 5px}
@@ -35,6 +35,12 @@ footer{background:#212121;color:white;text-align:center;padding:20px;font-size:1
 .check-box input{width:22px;height:22px;margin:0 12px 0 0;accent-color:#FF6B00}
 .check-box span{font-size:16px;font-weight:bold}
 .note{background:#E8F5E9;border-left:5px solid #4CAF50;padding:12px;border-radius:8px;margin:10px 0;font-size:14px;line-height:1.6}
+.id-box{background:#4A148C;color:white;padding:20px;border-radius:15px;text-align:center;margin:12px 0}
+.id-box h2{color:#FFD600;font-size:32px;margin:5px 0}
+.search-result{background:#E8F5E9;border:2px solid #4CAF50;border-radius:12px;padding:15px;margin-top:12px;line-height:1.8}
+.count-badge{display:inline-block;background:#4A148C;color:white;padding:4px 12px;border-radius:20px;font-size:13px;font-weight:bold;margin-left:8px}
+.share-btn{background:#25D366;margin-top:10px}
+.small-btn{background:#2196F3;padding:10px;font-size:14px;margin-top:8px}
 </style>
 </head>
 <body>
@@ -45,15 +51,16 @@ footer{background:#212121;color:white;text-align:center;padding:20px;font-size:1
 <div class="fee-badge">🎉 FREE ENTRY • Anyone Can Join!</div>
 </header>
 <div class="nav">
-<a href="#games">🏆 Competitions</a>
+<a href="#games">🏆 Games</a>
 <a href="#awards">🎁 Awards</a>
-<a href="#register">📝 Registration</a>
-<a href="#teams">🏏 Team Forming</a>
+<a href="#register">📝 Register</a>
+<a href="#checkid">🔍 Check ID</a>
+<a href="#teams">🏏 Teams</a>
+<a href="#teamlist">📋 Team List</a>
 </div>
 <div class="section">
 <h2>💬 Join WhatsApp Group</h2>
 <a class="btn" href="https://chat.whatsapp.com/LaTwknFVSb34UX2D9UMh08">💬 Join WhatsApp Group - CPL CRICKET</a>
-<p style="text-align:center;font-size:13px;color:#666">లింక్ మీద క్లిక్ చేస్తే మన ఊరి CPL CRICKET గ్రూప్ లో యాడ్ అవుతారు</p>
 </div>
 
 <div class="section" id="games">
@@ -75,27 +82,38 @@ footer{background:#212121;color:white;text-align:center;padding:20px;font-size:1
 </div>
 
 <div class="section" id="register">
-<h2>📝 Registration Process</h2>
-<div class="note">📌 <b>గమనిక:</b> ఏ ఆటలో పాల్గొనాలి అనుకుంటే ఆ ఆటకి విడివిడిగా రిజిస్ట్రేషన్ చేసుకోవాలి.<br>ఉదాహరణ: క్రికెట్ + కబడ్డీ రెండూ ఆడాలంటే - క్రికెట్ కి ఒకసారి, కబడ్డీ కి ఇంకోసారి రిజిస్టర్ చెయ్యాలి. లేదా కింద అన్ని ఆటలు టిక్ పెట్టి ఒకేసారి పంపొచ్చు.</div>
+<h2>📝 Individual Registration</h2>
+<div class="note">📌 <b>గమనిక:</b> ఏ ఆటలో పాల్గొనాలి అనుకుంటే ఆ ఆటకి విడివిడిగా రిజిస్ట్రేషన్ చేసుకోవాలి.<br>రిజిస్టర్ అయ్యాక మీకు <b>CPL ID</b> వస్తుంది.</div>
 <div class="card" style="border-left-color:#25D366">
-<div class="fee-box"><b>🎉 FREE ENTRY - No Fee!</b><br>Fill form below and send on WhatsApp to confirm your slot!</div>
+<div class="fee-box"><b>🎉 FREE ENTRY - No Fee!</b><br>Fill form below and send on WhatsApp!</div>
 <label>👤 Your Name *</label><input id="name" placeholder="Ex: Ramesh">
 <label>📱 Your Phone Number *</label><input id="phone" placeholder="Enter Your Own Phone Number" type="tel">
-<label>🏆 ఏ ఏ ఆటల్లో పాల్గొంటారు? టిక్ పెట్టండి *</label>
-<label class="check-box"><input type="checkbox" value="🌸 Rangoli Competition" class="game-check"><span>🌸 ముగ్గుల పోటీ</span></label>
+<label>🏆 ఏ ఏ ఆటల్లో పాల్గొంటారు? *</label>
+<label class="check-box"><input type="checkbox" value="🌸 Rangoli" class="game-check"><span>🌸 ముగ్గుల పోటీ</span></label>
 <label class="check-box"><input type="checkbox" value="🏃 Running Race" class="game-check"><span>🏃 పరుగు పందెం</span></label>
 <label class="check-box"><input type="checkbox" value="🏏 Cricket" class="game-check"><span>🏏 క్రికెట్ - 10 Overs</span></label>
 <label class="check-box"><input type="checkbox" value="🤼 Kabaddi" class="game-check"><span>🤼 కబడ్డీ</span></label>
 <label class="check-box"><input type="checkbox" value="🏐 Volleyball" class="game-check"><span>🏐 వాలీబాల్</span></label>
 <label>👥 Team Name (ఉంటే)</label><input id="team" placeholder="Ex: PRC Kings">
 <textarea id="msg" rows="2" placeholder="Ex: నేను క్రికెట్ + కబడ్డీ లో ఆడతాను"></textarea>
-<button onclick="sendWA()">💬 Register Now - Send on WhatsApp</button>
-<p style="text-align:center;font-size:13px;color:#666;margin-top:8px">ఒక్కో ఆటకి విడిగా రిజిస్టర్ కావాలంటే - ఆ ఆటని మాత్రమే టిక్ పెట్టి పంపండి</p>
+<button onclick="sendWA()">💬 Register Now - Get CPL ID + Send on WhatsApp</button>
+<div id="myIdBox"></div>
+</div>
+</div>
+
+<div class="section" id="checkid">
+<h2>🔍 Check Your Registration - ID తో వెతకండి</h2>
+<div class="card" style="border-left-color:#4A148C">
+<label>🆔 Enter Your CPL ID *</label><input id="searchId" placeholder="Ex: CPL1001" style="text-transform:uppercase">
+<button onclick="searchById()" style="background:#4A148C">🔍 Check Details</button>
+<div id="searchResult"></div>
+<h3 style="margin-top:20px">📋 Registered Players List</h3>
+<div id="allPlayers"></div>
 </div>
 </div>
 
 <div class="section" id="teams">
-<h2>🏆 Team Forming + Players Registration</h2>
+<h2>🏆 Team Wise Registration</h2>
 <p style="text-align:center">టీమ్ మొత్తాన్ని ఇక్కడే ఫామ్ చేసుకోండి!<br>ప్రతి ఆటకి విడివిడిగా టీమ్ రిజిస్ట్రేషన్ చేసుకోవాలి.</p>
 <h3>🏏 Cricket Team - 11 Players</h3>
 <div class="card" style="border-left-color:#4A148C">
@@ -112,46 +130,4 @@ footer{background:#212121;color:white;text-align:center;padding:20px;font-size:1
 <label>📱 Captain Phone *</label><input id="phoneKabaddi" placeholder="Captain Phone" type="tel">
 <label>👥 Players Names</label><textarea id="playersKabaddi" rows="5" placeholder="Ex:&#10;1. Ravi&#10;... 7 మంది పేర్లు"></textarea>
 <button onclick="addTeamFull('kabaddi')" style="background:#9C27B0">➕ Register My Kabaddi Team + Players</button>
-<div id="listKabaddi" style="margin-top:10px"></div></div>
-<h3>🏐 Volleyball Team - 6 Players</h3>
-<div class="card" style="border-left-color:#FF5722">
-<label>🏐 Team Name *</label><input id="newVolley" placeholder="Ex: PRC Smashers">
-<label>👑 Captain Name *</label><input id="capVolley" placeholder="Captain Name">
-<label>📱 Captain Phone *</label><input id="phoneVolley" placeholder="Captain Phone" type="tel">
-<label>👥 Players Names</label><textarea id="playersVolley" rows="5" placeholder="Ex:&#10;1. Kiran&#10;... 6 మంది పేర్లు"></textarea>
-<button onclick="addTeamFull('volleyball')" style="background:#FF5722">➕ Register My Volleyball Team + Players</button>
-<div id="listVolley" style="margin-top:10px"></div></div>
-</div>
-
-<div class="section">
-<a class="btn btn2" href="https://wa.me/919440449802?text=Hi! I want to join CHINNA PRC THANDA PREMIER LEAGUE CPL competitions. FREE ENTRY">📞 Contact Organizer - 94404 49802</a>
-</div>
-<footer><p>Organizer: 94404 49802<br>CHINNA PRC THANDA PREMIER LEAGUE (CPL) © 2026 | Our Village - Our Festival ❤️<br>FREE ENTRY | Anyone Can Join!</p></footer>
-<script>
-function sendWA(){
-let n=document.getElementById('name').value;let p=document.getElementById('phone').value;let t=document.getElementById('team').value;let m=document.getElementById('msg').value;
-let checked=document.querySelectorAll('.game-check:checked');
-if(!n||!p){alert('Please enter Your Name and Your Phone Number!');return;}
-if(checked.length==0){alert('దయచేసి కనీసం ఒక్క ఆటనైనా టిక్ పెట్టండి!');return;}
-let games=Array.from(checked).map(c=>c.value).join(', ');
-let text="🏆 CHINNA PRC THANDA PREMIER LEAGUE (CPL) REGISTRATION%0A%0A👤 Participant Name: "+n+"%0A📱 Participant Phone: "+p+"%0A🏆 Competitions: "+games+"%0A👥 Team: "+t+"%0A🎉 Entry: FREE%0A📝 Message: "+m+"%0A%0A📌 Note: ప్రతి ఆటకి విడివిడిగా రిజిస్ట్రేషన్ చేసుకోవాలి";
-window.open("https://wa.me/919440449802?text="+text,"_blank");
-}
-let data={cricket:JSON.parse(localStorage.getItem('prcCricketFull')||'[]'),kabaddi:JSON.parse(localStorage.getItem('prcKabaddiFull')||'[]'),volleyball:JSON.parse(localStorage.getItem('prcVolleyFull')||'[]')};
-if(data.cricket.length==0){data.cricket=[{team:"PRC Kings",cap:"Ramesh",phone:"",players:"Ramesh\nSuresh\nRavi\nKiran"}];}
-function showAll(){
-function render(list,icon){return list.map((t,i)=>'<div class="team"><b>'+icon+' '+t.team+'</b><br>👑 Captain: '+t.cap+' | 📱 '+t.phone+'<div class="players"><b>Players:</b><br>'+t.players.replace(/\n/g,'<br>')+'</div><span style="font-size:12px;color:#888">Team #'+(i+1)+'</span></div>').join('');}
-document.getElementById('listCricket').innerHTML=render(data.cricket,'🏏');document.getElementById('listKabaddi').innerHTML=render(data.kabaddi,'🤼');document.getElementById('listVolley').innerHTML=render(data.volleyball,'🏐');
-}
-function addTeamFull(type){
-let map={cricket:['newCricket','capCricket','phoneCricket','playersCricket','prcCricketFull','Cricket'],kabaddi:['newKabaddi','capKabaddi','phoneKabaddi','playersKabaddi','prcKabaddiFull','Kabaddi'],volleyball:['newVolley','capVolley','phoneVolley','playersVolley','prcVolleyFull','Volleyball']};
-let ids=map[type];let t=document.getElementById(ids[0]).value;let c=document.getElementById(ids[1]).value;let ph=document.getElementById(ids[2]).value;let pl=document.getElementById(ids[3]).value;
-if(!t||!c||!ph||!pl){alert('Team Name, Captain Name, Phone, Players Names అన్నీ రాయాలి బ్రో!');return;}
-let obj={team:t,cap:c,phone:ph,players:pl};data[type].push(obj);localStorage.setItem(ids[4],JSON.stringify(data[type]));
-document.getElementById(ids[0]).value='';document.getElementById(ids[1]).value='';document.getElementById(ids[2]).value='';document.getElementById(ids[3]).value='';showAll();
-let text="🏆 CHINNA PRC THANDA PREMIER LEAGUE (CPL) - TEAM REGISTRATION%0A%0A🏆 Game: "+ids[5]+"%0A👥 Team: "+t+"%0A👑 Captain: "+c+"%0A📱 Captain Phone: "+ph+"%0A👥 Players:%0A"+encodeURIComponent(pl)+"%0A🎉 Entry: FREE";
-window.open("https://wa.me/919440449802?text="+text,"_blank");alert('Super! Team + Players Registered! 🎉');}
-showAll();
-</script>
-</body>
-</html>
+<div id
