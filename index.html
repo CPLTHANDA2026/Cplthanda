@@ -34,8 +34,10 @@ button{width:100%;background:#FF6B00;color:white;border:none;padding:15px;border
 .live-dot{color:red;font-weight:bold;animation:blink 1s infinite}
 @keyframes blink{50%{opacity:0}}
 .score{font-size:32px;font-weight:bold;text-align:center;margin:10px 0}
-.vs{text-align:center;color:#888}
 footer{background:#212121;color:white;text-align:center;padding:20px;font-size:14px}
+.admin{background:#111;color:white;border-radius:15px;padding:20px;margin-bottom:18px}
+.admin h3{color:#FFD600}
+.admin input,.admin select{background:#222;color:white;border:1px solid #555}
 </style>
 </head>
 <body>
@@ -50,84 +52,92 @@ footer{background:#212121;color:white;text-align:center;padding:20px;font-size:1
 <a href="#games">🏆 Competitions</a>
 <a href="#register">📝 Registration</a>
 <a href="#teams">🏏 Teams</a>
+<a href="#admin">🔐 Update Score</a>
 </div>
 
 <div class="section" id="live">
 <h2>🔴 LIVE SCORE - Online Score</h2>
-<p style="text-align:center">Match జరుగుతున్నప్పుడు ఇక్కడే Live Score చూడొచ్చు!</p>
+<p style="text-align:center">Match జరుగుతున్నప్పుడు ఇక్కడే Live Score చూడొచ్చు! Refresh చేస్తే కొత్త స్కోర్ వస్తుంది.</p>
 
 <div class="live">
-<div class="live-head"><b>🏏 CRICKET - Final</b><span class="live-dot">● LIVE</span></div>
-<p style="text-align:center;margin-top:8px">Repalle Rock Stars <b>VS</b> CPL Kings</p>
-<div class="score">125 / 4 <span style="font-size:16px;color:#666">(12 Overs)</span></div>
-<p style="text-align:center">CPL Kings Need <b>35 Runs in 18 Balls</b> to Win!</p>
-<p style="text-align:center;font-size:13px;color:#888">Last Update: Just Now • Refresh page to see latest score</p>
+<div class="live-head"><b>🏏 CRICKET - <span id="cMatch">Final</span></b><span class="live-dot">● LIVE</span></div>
+<p style="text-align:center;margin-top:8px"><span id="cTeam1">Repalle Rock Stars</span> <b>VS</b> <span id="cTeam2">CPL Kings</span></p>
+<div class="score"><span id="cScore">125 / 4</span> <span style="font-size:16px;color:#666">(<span id="cOver">12 Overs</span>)</span></div>
+<p style="text-align:center" id="cMsg">CPL Kings Need <b>35 Runs in 18 Balls</b> to Win!</p>
 </div>
 
 <div class="live">
-<div class="live-head"><b>🤼 KABADDI - Semi Final 1</b><span class="live-dot">● LIVE</span></div>
-<p style="text-align:center;margin-top:8px">Thanda Tigers <b>VS</b> Repalle Warriors</p>
-<div class="score">32 - 28</div>
-<p style="text-align:center">2nd Half • 5 Mins Left!</p>
+<div class="live-head"><b>🤼 KABADDI - <span id="kMatch">Semi Final 1</span></b><span class="live-dot">● LIVE</span></div>
+<p style="text-align:center;margin-top:8px"><span id="kTeam1">Thanda Tigers</span> <b>VS</b> <span id="kTeam2">Repalle Warriors</span></p>
+<div class="score"><span id="kScore">32 - 28</span></div>
+<p style="text-align:center" id="kMsg">2nd Half • 5 Mins Left!</p>
 </div>
 
 <div class="live">
-<div class="live-head"><b>🏐 VOLLEYBALL - League Match</b><span style="color:#888;font-weight:bold">● UPCOMING</span></div>
-<p style="text-align:center;margin-top:8px">Repalle Smashers <b>VS</b> Thanda Spikers</p>
-<div class="score" style="font-size:20px">Today Evening 5 PM</div>
+<div class="live-head"><b>🏐 VOLLEYBALL - <span id="vMatch">League Match</span></b><span style="color:#888;font-weight:bold">● <span id="vStatus">UPCOMING</span></span></div>
+<p style="text-align:center;margin-top:8px"><span id="vTeam1">Repalle Smashers</span> <b>VS</b> <span id="vTeam2">Thanda Spikers</span></p>
+<div class="score" style="font-size:20px"><span id="vScore">Today Evening 5 PM</span></div>
+<p style="text-align:center" id="vMsg"></p>
+</div>
 </div>
 
-<div class="card" style="border-left-color:red">
-<h3>📝 Score Update (Only for Organizer)</h3>
-<p>Match లో Score మారినప్పుడు ఇక్కడ రాసి WhatsApp లో పంపితే, నేను సైట్ లో Update చేస్తాను!</p>
-<label>Match - Ex: Cricket Final</label>
-<input id="match" placeholder="Ex: Cricket Final - Rock Stars vs Kings">
-<label>Score - Ex: 125/4 (12 Overs)</label>
-<input id="scoreIn" placeholder="Ex: 125/4">
-<button onclick="sendScore()" style="background:#FF0000">📤 Send Score Update on WhatsApp</button>
+<div class="section" id="admin">
+<div class="admin">
+<h3>🔐 Organizer Only - Score Update</h3>
+<p style="font-size:14px;color:#ccc">Password తెలిసిన వాళ్ళు మాత్రమే Score మార్చగలరు. Password: <b>2026</b></p>
+<label style="color:#fff">🔑 Password</label>
+<input id="pwd" type="password" placeholder="Password - 2026">
+<label style="color:#fff">🏏 Cricket - Team 1 vs Team 2</label>
+<input id="uC1" placeholder="Ex: Rock Stars">
+<input id="uC2" placeholder="Ex: CPL Kings">
+<label style="color:#fff">🏏 Cricket Score - Ex: 150 / 5</label>
+<input id="uCScore" placeholder="Ex: 150 / 5">
+<label style="color:#fff">🏏 Overs - Ex: 14 Overs</label>
+<input id="uCOver" placeholder="Ex: 14 Overs">
+<label style="color:#fff">🏏 Message - Ex: Need 20 runs in 12 balls</label>
+<input id="uCMsg" placeholder="Ex: Need 20 runs...">
+<button onclick="updateCricket()" style="background:#FF0000">🔴 Update Cricket Score</button>
+<br><br>
+<label style="color:#fff">🤼 Kabaddi Score - Ex: 35 - 30</label>
+<input id="uKScore" placeholder="Ex: 35 - 30">
+<input id="uKMsg" placeholder="Ex: 2nd Half - 2 mins left">
+<button onclick="updateKabaddi()" style="background:#9C27B0">🤼 Update Kabaddi Score</button>
+<br><br>
+<label style="color:#fff">🏐 Volleyball Score - Ex: Set 1 - 21-18</label>
+<input id="uVScore" placeholder="Ex: Set 1 - 21-18">
+<button onclick="updateVolley()" style="background:#FF5722">🏐 Update Volleyball Score</button>
+<p style="font-size:12px;color:#aaa;margin-top:10px">Note: నీ ఫోన్ లో Update చేస్తే నీ ఫోన్ లోనే కనిపిస్తుంది. అందరికీ కనిపించాలంటే నాకు స్కోర్ చెప్పు, నేను GitHub లో Update చేస్తా!</p>
 </div>
 </div>
 
 <div class="section">
 <h2>💬 Join WhatsApp Group</h2>
-<p style="text-align:center">All updates, match timings and photos will be shared here!</p>
 <a class="btn" href="https://chat.whatsapp.com/LaTwknFVSb34UX2D9UMh08">💬 Join WhatsApp Group</a>
 </div>
 
 <div class="section" id="games">
 <h2>🏆 Village Competitions</h2>
-<div class="card"><h3>🌸 Rangoli Competition</h3><p><b>Time:</b> Sankranti Day, 7 AM Morning. Most beautiful Rangoli wins the prize!</p><p class="fee">Entry Fee: ₹100 /-</p><span class="tag t1">Open for All Women</span></div>
-<div class="card"><h3>🏃 Running Race</h3><p><b>Categories:</b> Kids (5-10), Teens (10-15), Open. 100m & 200m Race. Winners get Medal + Prize!</p><p class="fee">Entry Fee: ₹100 /-</p><span class="tag t2">Open for All</span></div>
-<div class="card"><h3>🏏 Cricket Tournament</h3><p><b>Format:</b> 8 Overs - 11 Players per Team. One team from each street. Final winners get Trophy + Cash Prize!</p><p class="fee">Entry Fee: ₹100 /- Per Person</p><span class="tag t3">Team Game</span></div>
-<div class="card"><h3>🤼 Kabaddi</h3><p><b>Format:</b> 7 vs 7 - Village Style Kabaddi. Old vs New - Who will win?</p><p class="fee">Entry Fee: ₹100 /- Per Person</p><span class="tag t4">Our Village Game</span></div>
-<div class="card"><h3>🏐 Volleyball</h3><p><b>Format:</b> 6 vs 6 - League + Final. Final match under lights in the evening!</p><p class="fee">Entry Fee: ₹100 /- Per Person</p><span class="tag t5">Evening Final</span></div>
+<div class="card"><h3>🌸 Rangoli Competition</h3><p><b>Time:</b> Sankranti Day, 7 AM Morning.</p><p class="fee">Entry Fee: ₹100 /-</p><span class="tag t1">Open for All Women</span></div>
+<div class="card"><h3>🏃 Running Race</h3><p><b>Categories:</b> Kids, Teens, Open. 100m & 200m Race.</p><p class="fee">Entry Fee: ₹100 /-</p><span class="tag t2">Open for All</span></div>
+<div class="card"><h3>🏏 Cricket Tournament</h3><p><b>Format:</b> 8 Overs - 11 Players per Team.</p><p class="fee">Entry Fee: ₹100 /- Per Person</p><span class="tag t3">Team Game</span></div>
+<div class="card"><h3>🤼 Kabaddi</h3><p><b>Format:</b> 7 vs 7 - Village Style Kabaddi.</p><p class="fee">Entry Fee: ₹100 /- Per Person</p><span class="tag t4">Our Village Game</span></div>
+<div class="card"><h3>🏐 Volleyball</h3><p><b>Format:</b> 6 vs 6 - League + Final.</p><p class="fee">Entry Fee: ₹100 /- Per Person</p><span class="tag t5">Evening Final</span></div>
 </div>
 
 <div class="section" id="register">
 <h2>📝 Registration Form - ₹100 Only</h2>
 <div class="card" style="border-left-color:#25D366">
-<div class="fee-box"><b>🎟️ Registration Fee: ₹100 /-</b><br>Anyone can register! Pay fee on spot / to organizer.<br>Fill form below and send on WhatsApp to confirm your slot!</div>
+<div class="fee-box"><b>🎟️ Registration Fee: ₹100 /-</b><br>Fill form below and send on WhatsApp!</div>
 <label>👤 Your Name *</label>
 <input id="name" placeholder="Ex: Ramesh">
 <label>📱 Your Phone Number *</label>
 <input id="phone" placeholder="Enter Your Own Phone Number" type="tel">
 <label>🏆 Which Competition? *</label>
-<select id="game">
-<option>🌸 Rangoli Competition - ₹100</option>
-<option>🏃 Running Race - ₹100</option>
-<option>🏏 Cricket - ₹100</option>
-<option>🤼 Kabaddi - ₹100</option>
-<option>🏐 Volleyball - ₹100</option>
-</select>
-<label>👥 Team Name (For Cricket / Kabaddi / Volleyball)</label>
+<select id="game"><option>🌸 Rangoli Competition - ₹100</option><option>🏃 Running Race - ₹100</option><option>🏏 Cricket - ₹100</option><option>🤼 Kabaddi - ₹100</option><option>🏐 Volleyball - ₹100</option></select>
+<label>👥 Team Name</label>
 <input id="team" placeholder="Ex: Repalle Rock Stars">
 <label>💰 Payment Status</label>
-<select id="pay">
-<option>Will Pay on Spot - Cash</option>
-<option>Already Paid</option>
-<option>Will Pay on PhonePe / Google Pay</option>
-</select>
-<label>📝 Anything Else?</label>
+<select id="pay"><option>Will Pay on Spot - Cash</option><option>Already Paid</option><option>Will Pay on PhonePe / Google Pay</option></select>
 <textarea id="msg" rows="2" placeholder="Ex: Our team has 11 members"></textarea>
 <button onclick="sendWA()">💬 Register Now - Send on WhatsApp</button>
 </div>
@@ -137,61 +147,70 @@ footer{background:#212121;color:white;text-align:center;padding:20px;font-size:1
 <h2>🏆 All Teams - Registered</h2>
 <p style="text-align:center">Add your team here! Entry Fee ₹100 per player.</p>
 <h3>🏏 Cricket Teams</h3>
-<label>🏏 Team Name</label>
-<input id="newCricket" placeholder="Ex: CPL Kings">
-<label>👑 Captain Name</label>
-<input id="capCricket" placeholder="Captain Name">
+<input id="newCricket" placeholder="Ex: CPL Kings"><input id="capCricket" placeholder="Captain Name">
 <button onclick="addTeam('cricket')" style="background:#4A148C">➕ Add My Cricket Team</button>
 <div id="listCricket" style="margin-top:10px"></div>
 <h3>🤼 Kabaddi Teams</h3>
-<label>🤼 Team Name</label>
-<input id="newKabaddi" placeholder="Ex: Thanda Tigers">
-<label>👑 Captain Name</label>
-<input id="capKabaddi" placeholder="Captain Name">
+<input id="newKabaddi" placeholder="Ex: Thanda Tigers"><input id="capKabaddi" placeholder="Captain Name">
 <button onclick="addTeam('kabaddi')" style="background:#9C27B0">➕ Add My Kabaddi Team</button>
 <div id="listKabaddi" style="margin-top:10px"></div>
 <h3>🏐 Volleyball Teams</h3>
-<label>🏐 Team Name</label>
-<input id="newVolley" placeholder="Ex: Repalle Smashers">
-<label>👑 Captain Name</label>
-<input id="capVolley" placeholder="Captain Name">
+<input id="newVolley" placeholder="Ex: Repalle Smashers"><input id="capVolley" placeholder="Captain Name">
 <button onclick="addTeam('volleyball')" style="background:#FF5722">➕ Add My Volleyball Team</button>
 <div id="listVolley" style="margin-top:10px"></div>
 </div>
 
-<div class="section" id="winners">
-<h2>🥇 Last Year Winners</h2>
-<table>
-<tr><th>Competition</th><th>Winner</th><th>Prize</th></tr>
-<tr><td>🌸 Rangoli</td><td>Write Name</td><td>🥇 1st Prize</td></tr>
-<tr><td>🏃 Running</td><td>Write Name</td><td>🥇 1st Prize</td></tr>
-<tr><td>🏏 Cricket</td><td>Team Name</td><td>🏆 Trophy</td></tr>
-<tr><td>🤼 Kabaddi</td><td>Team Name</td><td>🏆 Trophy</td></tr>
-<tr><td>🏐 Volleyball</td><td>Team Name</td><td>🏆 Trophy</td></tr>
-</table>
-</div>
 <div class="section">
 <a class="btn btn2" href="https://wa.me/919440449802?text=Hi! I want to join CPL THANDA competitions. Fee Rs.100">📞 Contact Organizer - 94404 49802</a>
 </div>
 <footer><p>Organizer: 94404 49802<br>CPL THANDA © 2026 | Our Village - Our Festival ❤️<br>Entry Fee ₹100 Only | Anyone Can Join!</p></footer>
 <script>
+function checkPwd(){let p=document.getElementById('pwd').value;if(p!=="2026"){alert('Wrong Password bro! Password is 2026');return false;}return true;}
+function updateCricket(){
+if(!checkPwd())return;
+let t1=document.getElementById('uC1').value;let t2=document.getElementById('uC2').value;
+let s=document.getElementById('uCScore').value;let o=document.getElementById('uCOver').value;let m=document.getElementById('uCMsg').value;
+if(t1)document.getElementById('cTeam1').innerText=t1;
+if(t2)document.getElementById('cTeam2').innerText=t2;
+if(s)document.getElementById('cScore').innerText=s;
+if(o)document.getElementById('cOver').innerText=o;
+if(m)document.getElementById('cMsg').innerText=m;
+localStorage.setItem('cplLive',JSON.stringify({t1:t1||document.getElementById('cTeam1').innerText,t2:t2||document.getElementById('cTeam2').innerText,s:document.getElementById('cScore').innerText,o:document.getElementById('cOver').innerText,m:document.getElementById('cMsg').innerText}));
+alert('Cricket Score Updated! 🎉');
+}
+function updateKabaddi(){
+if(!checkPwd())return;
+let s=document.getElementById('uKScore').value;let m=document.getElementById('uKMsg').value;
+if(s)document.getElementById('kScore').innerText=s;
+if(m)document.getElementById('kMsg').innerText=m;
+alert('Kabaddi Score Updated! 🎉');
+}
+function updateVolley(){
+if(!checkPwd())return;
+let s=document.getElementById('uVScore').value;
+if(s){document.getElementById('vScore').innerText=s;document.getElementById('vStatus').innerText='LIVE';}
+alert('Volleyball Score Updated! 🎉');
+}
 function sendWA(){
-let n=document.getElementById('name').value;
-let p=document.getElementById('phone').value;
-let g=document.getElementById('game').value;
-let t=document.getElementById('team').value;
-let pay=document.getElementById('pay').value;
-let m=document.getElementById('msg').value;
+let n=document.getElementById('name').value;let p=document.getElementById('phone').value;let g=document.getElementById('game').value;let t=document.getElementById('team').value;let pay=document.getElementById('pay').value;let m=document.getElementById('msg').value;
 if(!n||!p){alert('Please enter Your Name and Your Phone Number!');return;}
 let text="🏆 CPL THANDA REGISTRATION%0A%0A👤 Participant Name: "+n+"%0A📱 Participant Phone: "+p+"%0A🏆 Competition: "+g+"%0A👥 Team: "+t+"%0A💰 Fee: Rs.100 - "+pay+"%0A📝 Message: "+m;
 window.open("https://wa.me/919440449802?text="+text,"_blank");
 }
-function sendScore(){
-let m=document.getElementById('match').value;
-let s=document.getElementById('scoreIn').value;
-if(!m||!s){alert('Match and Score rayali bro!');return;}
-let text="🔴 LIVE SCORE UPDATE%0A%0A🏆 Match: "+m+"%0A📊 Score: "+s;
-window.open("https://wa.me/919440449802?text="+text,"_blank");
+let data={cricket:JSON.parse(localStorage.getItem('cplCricket')||'["Repalle Rock Stars - Captain: Ramesh","CPL Kings - Captain: Suresh"]'),kabaddi:JSON.parse(localStorage.getItem('cplKabaddi')||'["Thanda Tigers - Captain: Ravi"]'),volleyball:JSON.parse(localStorage.getItem('cplVolley')||'["Repalle Smashers - Captain: Kiran"]')};
+function showAll(){
+document.getElementById('listCricket').innerHTML=data.cricket.map((t,i)=>'<div class="team"><span>🏏 '+t+'</span><b>#'+(i+1)+'</b></div>').join('');
+document.getElementById('listKabaddi').innerHTML=data.kabaddi.map((t,i)=>'<div class="team"><span>🤼 '+t+'</span><b>#'+(i+1)+'</b></div>').join('');
+document.getElementById('listVolley').innerHTML=data.volleyball.map((t,i)=>'<div class="team"><span>🏐 '+t+'</span><b>#'+(i+1)+'</b></div>').join('');
 }
-let data={
-cricket: JSON.parse(localStorage.getItem('c
+function addTeam(type){
+let map={cricket:['newCricket','capCricket','cplCricket'],kabaddi:['newKabaddi','capKabaddi','cplKabaddi'],volleyball:['newVolley','capVolley','cplVolley']};
+let ids=map[type];let t=document.getElementById(ids[0]).value;let c=document.getElementById(ids[1]).value;
+if(!t||!c){alert('Team Name and Captain Name required bro!');return;}
+data[type].push(t+" - Captain: "+c);localStorage.setItem(ids[2],JSON.stringify(data[type]));
+document.getElementById(ids[0]).value='';document.getElementById(ids[1]).value='';showAll();alert('Super! Your Team Added! 🎉');
+}
+showAll();
+</script>
+</body>
+</html>
