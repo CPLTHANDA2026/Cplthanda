@@ -29,6 +29,12 @@ input,select,textarea{width:100%;padding:13px;margin:8px 0;border:2px solid #ddd
 button{width:100%;background:#FF6B00;color:white;border:none;padding:15px;border-radius:12px;font-size:18px;font-weight:bold;cursor:pointer}
 .team{background:#fff;border:2px solid #FF9800;border-radius:12px;padding:12px;margin:8px 0;display:flex;justify-content:space-between;align-items:center}
 .fee-box{background:#FFF3E0;border:2px dashed #FF6B00;border-radius:12px;padding:15px;text-align:center;margin:12px 0}
+.live{border:2px solid #FF0000;border-radius:15px;padding:15px;background:#fff;margin-bottom:15px}
+.live-head{display:flex;justify-content:space-between;align-items:center}
+.live-dot{color:red;font-weight:bold;animation:blink 1s infinite}
+@keyframes blink{50%{opacity:0}}
+.score{font-size:32px;font-weight:bold;text-align:center;margin:10px 0}
+.vs{text-align:center;color:#888}
 footer{background:#212121;color:white;text-align:center;padding:20px;font-size:14px}
 </style>
 </head>
@@ -40,16 +46,54 @@ footer{background:#212121;color:white;text-align:center;padding:20px;font-size:1
 <div class="fee-badge">🎟️ Entry Fee: Only ₹100 /- • Anyone Can Register!</div>
 </header>
 <div class="nav">
+<a href="#live">🔴 Live Score</a>
 <a href="#games">🏆 Competitions</a>
 <a href="#register">📝 Registration</a>
 <a href="#teams">🏏 Teams</a>
-<a href="#winners">🥇 Winners</a>
 </div>
+
+<div class="section" id="live">
+<h2>🔴 LIVE SCORE - Online Score</h2>
+<p style="text-align:center">Match జరుగుతున్నప్పుడు ఇక్కడే Live Score చూడొచ్చు!</p>
+
+<div class="live">
+<div class="live-head"><b>🏏 CRICKET - Final</b><span class="live-dot">● LIVE</span></div>
+<p style="text-align:center;margin-top:8px">Repalle Rock Stars <b>VS</b> CPL Kings</p>
+<div class="score">125 / 4 <span style="font-size:16px;color:#666">(12 Overs)</span></div>
+<p style="text-align:center">CPL Kings Need <b>35 Runs in 18 Balls</b> to Win!</p>
+<p style="text-align:center;font-size:13px;color:#888">Last Update: Just Now • Refresh page to see latest score</p>
+</div>
+
+<div class="live">
+<div class="live-head"><b>🤼 KABADDI - Semi Final 1</b><span class="live-dot">● LIVE</span></div>
+<p style="text-align:center;margin-top:8px">Thanda Tigers <b>VS</b> Repalle Warriors</p>
+<div class="score">32 - 28</div>
+<p style="text-align:center">2nd Half • 5 Mins Left!</p>
+</div>
+
+<div class="live">
+<div class="live-head"><b>🏐 VOLLEYBALL - League Match</b><span style="color:#888;font-weight:bold">● UPCOMING</span></div>
+<p style="text-align:center;margin-top:8px">Repalle Smashers <b>VS</b> Thanda Spikers</p>
+<div class="score" style="font-size:20px">Today Evening 5 PM</div>
+</div>
+
+<div class="card" style="border-left-color:red">
+<h3>📝 Score Update (Only for Organizer)</h3>
+<p>Match లో Score మారినప్పుడు ఇక్కడ రాసి WhatsApp లో పంపితే, నేను సైట్ లో Update చేస్తాను!</p>
+<label>Match - Ex: Cricket Final</label>
+<input id="match" placeholder="Ex: Cricket Final - Rock Stars vs Kings">
+<label>Score - Ex: 125/4 (12 Overs)</label>
+<input id="scoreIn" placeholder="Ex: 125/4">
+<button onclick="sendScore()" style="background:#FF0000">📤 Send Score Update on WhatsApp</button>
+</div>
+</div>
+
 <div class="section">
 <h2>💬 Join WhatsApp Group</h2>
 <p style="text-align:center">All updates, match timings and photos will be shared here!</p>
 <a class="btn" href="https://chat.whatsapp.com/LaTwknFVSb34UX2D9UMh08">💬 Join WhatsApp Group</a>
 </div>
+
 <div class="section" id="games">
 <h2>🏆 Village Competitions</h2>
 <div class="card"><h3>🌸 Rangoli Competition</h3><p><b>Time:</b> Sankranti Day, 7 AM Morning. Most beautiful Rangoli wins the prize!</p><p class="fee">Entry Fee: ₹100 /-</p><span class="tag t1">Open for All Women</span></div>
@@ -58,6 +102,7 @@ footer{background:#212121;color:white;text-align:center;padding:20px;font-size:1
 <div class="card"><h3>🤼 Kabaddi</h3><p><b>Format:</b> 7 vs 7 - Village Style Kabaddi. Old vs New - Who will win?</p><p class="fee">Entry Fee: ₹100 /- Per Person</p><span class="tag t4">Our Village Game</span></div>
 <div class="card"><h3>🏐 Volleyball</h3><p><b>Format:</b> 6 vs 6 - League + Final. Final match under lights in the evening!</p><p class="fee">Entry Fee: ₹100 /- Per Person</p><span class="tag t5">Evening Final</span></div>
 </div>
+
 <div class="section" id="register">
 <h2>📝 Registration Form - ₹100 Only</h2>
 <div class="card" style="border-left-color:#25D366">
@@ -85,14 +130,12 @@ footer{background:#212121;color:white;text-align:center;padding:20px;font-size:1
 <label>📝 Anything Else?</label>
 <textarea id="msg" rows="2" placeholder="Ex: Our team has 11 members"></textarea>
 <button onclick="sendWA()">💬 Register Now - Send on WhatsApp</button>
-<p style="font-size:13px;color:#888;text-align:center;margin-top:8px">After clicking, WhatsApp will open and message will go to Organizer - 94404 49802. Just press Send!</p>
 </div>
 </div>
 
 <div class="section" id="teams">
 <h2>🏆 All Teams - Registered</h2>
 <p style="text-align:center">Add your team here! Entry Fee ₹100 per player.</p>
-
 <h3>🏏 Cricket Teams</h3>
 <label>🏏 Team Name</label>
 <input id="newCricket" placeholder="Ex: CPL Kings">
@@ -100,7 +143,6 @@ footer{background:#212121;color:white;text-align:center;padding:20px;font-size:1
 <input id="capCricket" placeholder="Captain Name">
 <button onclick="addTeam('cricket')" style="background:#4A148C">➕ Add My Cricket Team</button>
 <div id="listCricket" style="margin-top:10px"></div>
-
 <h3>🤼 Kabaddi Teams</h3>
 <label>🤼 Team Name</label>
 <input id="newKabaddi" placeholder="Ex: Thanda Tigers">
@@ -108,7 +150,6 @@ footer{background:#212121;color:white;text-align:center;padding:20px;font-size:1
 <input id="capKabaddi" placeholder="Captain Name">
 <button onclick="addTeam('kabaddi')" style="background:#9C27B0">➕ Add My Kabaddi Team</button>
 <div id="listKabaddi" style="margin-top:10px"></div>
-
 <h3>🏐 Volleyball Teams</h3>
 <label>🏐 Team Name</label>
 <input id="newVolley" placeholder="Ex: Repalle Smashers">
@@ -145,28 +186,12 @@ if(!n||!p){alert('Please enter Your Name and Your Phone Number!');return;}
 let text="🏆 CPL THANDA REGISTRATION%0A%0A👤 Participant Name: "+n+"%0A📱 Participant Phone: "+p+"%0A🏆 Competition: "+g+"%0A👥 Team: "+t+"%0A💰 Fee: Rs.100 - "+pay+"%0A📝 Message: "+m;
 window.open("https://wa.me/919440449802?text="+text,"_blank");
 }
+function sendScore(){
+let m=document.getElementById('match').value;
+let s=document.getElementById('scoreIn').value;
+if(!m||!s){alert('Match and Score rayali bro!');return;}
+let text="🔴 LIVE SCORE UPDATE%0A%0A🏆 Match: "+m+"%0A📊 Score: "+s;
+window.open("https://wa.me/919440449802?text="+text,"_blank");
+}
 let data={
-cricket: JSON.parse(localStorage.getItem('cplCricket')||'["Repalle Rock Stars - Captain: Ramesh","CPL Kings - Captain: Suresh"]'),
-kabaddi: JSON.parse(localStorage.getItem('cplKabaddi')||'["Thanda Tigers - Captain: Ravi"]'),
-volleyball: JSON.parse(localStorage.getItem('cplVolley')||'["Repalle Smashers - Captain: Kiran"]')
-};
-function showAll(){
-document.getElementById('listCricket').innerHTML=data.cricket.map((t,i)=>'<div class="team"><span>🏏 '+t+'</span><b>#'+(i+1)+'</b></div>').join('');
-document.getElementById('listKabaddi').innerHTML=data.kabaddi.map((t,i)=>'<div class="team"><span>🤼 '+t+'</span><b>#'+(i+1)+'</b></div>').join('');
-document.getElementById('listVolley').innerHTML=data.volleyball.map((t,i)=>'<div class="team"><span>🏐 '+t+'</span><b>#'+(i+1)+'</b></div>').join('');
-}
-function addTeam(type){
-let map={cricket:['newCricket','capCricket','cplCricket'],kabaddi:['newKabaddi','capKabaddi','cplKabaddi'],volleyball:['newVolley','capVolley','cplVolley']};
-let ids=map[type];
-let t=document.getElementById(ids[0]).value;
-let c=document.getElementById(ids[1]).value;
-if(!t||!c){alert('Team Name and Captain Name required bro!');return;}
-data[type].push(t+" - Captain: "+c);
-localStorage.setItem(ids[2],JSON.stringify(data[type]));
-document.getElementById(ids[0]).value='';document.getElementById(ids[1]).value='';
-showAll();alert('Super! Your Team Added! 🎉 Fee Rs.100 per player');
-}
-showAll();
-</script>
-</body>
-</html>
+cricket: JSON.parse(localStorage.getItem('c
